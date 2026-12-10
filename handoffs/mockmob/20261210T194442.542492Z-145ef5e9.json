@@ -1,0 +1,23 @@
+{
+  "id": "20261210T194442.542492Z-145ef5e9",
+  "observed_at": "2026-12-10T19:44:42.542492+00:00",
+  "agent": "claude-auto",
+  "task": "Auto-capture: claude session 040e88c1",
+  "status": "paused",
+  "done": "Auto-captured at SessionEnd. Turns: 2. Last message: I added annotation and more advanced controls to the floating window. The changes apply the next time you open Glint, from the same shortcut.\n\n**New buttons on the floating bar (while recording)**\n- **Draw** (Alt+A): opens a drawing panel with a live preview of your recording. Whatever you do on that preview shows in the video. The tools are:\n  - pen, highlighter, arrow and box, in red, yellow, gr",
+  "next": "Unverified auto-capture. Read the session transcript and live repo state before continuing.",
+  "blockers": [],
+  "evidence": [
+    "C:\\Users\\atish\\.claude\\projects\\C--Users-atish-Desktop-mockmob-copy\\040e88c1-4654-427d-8dde-59718f87f171.jsonl"
+  ],
+  "touched_files": [
+    "C:\\Users\\atish\\AppData\\Local\\Programs\\Glint\\install-shortcuts.ps1",
+    "C:\\Users\\atish\\AppData\\Local\\Temp\\claude\\dc2af5953cc5fcb1\\040e88c1-4654-427d-8dde-59718f87f171\\scratchpad\\cdp-test.mjs",
+    "C:\\Users\\atish\\AppData\\Local\\Programs\\Glint\\index.html",
+    "C:\\Users\\atish\\AppData\\Local\\Temp\\claude\\dc2af5953cc5fcb1\\040e88c1-4654-427d-8dde-59718f87f171\\scratchpad\\cdp-test2.mjs"
+  ],
+  "verification": "auto-captured by hook; not agent-verified",
+  "cost_and_pending_requests": "unknown; hook does not see provider receipts",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
