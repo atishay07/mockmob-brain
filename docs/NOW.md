@@ -2,6 +2,15 @@
 
 **Before any UI work, read `UI-AUDIT-LOG.md` (this folder): what has already been looked at, what holds, what was fixed, what is open, and how to capture screens fast. Add your own findings to it. (Owner, 12 Nov 2026.)**
 
+## 11 Dec 2026, about 2 am IST: LIVE = main fdc30d686 (unchanged since 26 Nov). Launch review and the CUET 2027 / DU plan written; nothing built
+- Read first: `PLAN-2026-12-11-CUET-2027-DU-CHANGES.md` (facts, where the rules sit in the code, three phases, launch list, his decisions).
+- **NTA's CUET UG 2027 bulletin is NOT out** (nta.gov.in/exams/cuet read directly: "yet to be published"). A four-subject cap and shorter papers are press reports only.
+- **"Three instead of four" is DU:** the Academic Council (27 Nov 2026, press reports) approved merit on the best three CUET papers from 2027-28, so out of 750, with no CUET language score needed. The Executive Council meets 11 Dec 2026. DU has published nothing; programme-wise combinations are unknown. Never state it as final before DU's own notice.
+- The site is truthful today (rules are labelled 2026). The 1000 scale and the four-paper shape sit in about ten files (list in the plan, section 2); the subject cap is one constant in `src/lib/cuetRules.mjs`.
+- Waiting for his word: start Phase 1 (one rules file, a dated "what is changing" passage, a daily check of the official pages) or wait; how a 2026 cutoff reads on a 750 scale; the wording.
+- Launch list checked today: Supabase still Free, no DMARC record, Supabase leaked-password check off; the rest of the 15 Nov owner-only list could not be checked from here.
+- DISK: 83 GB free at 1:30 am, 117 GB under the 200 GB floor. This session wrote nothing. No build or render before a clean-up.
+
 ## 26 Nov 2026, afternoon IST: LIVE = main fdc30d686 (hero film v12 + the desktop jump fix); rollback = 021ddc269 (v12 only), then 458481e2b (v10). The scrapped home pass 956278f04 stays unpushed: NEVER push it
 - Read first: ledger rows LK436 (he scrapped the home pass), LK437 (his own coverage line for the film) and the two outcome rows under them.
 - **Hero film v12 is live (021ddc269):** v10 with his line, "We checked the real CUET 2026 papers, question by question. Two in every three questions were already covered on MockMob last year, but we didn't stop there. For CUET 2027, we built the rest. Now almost every single question is there on MockMob." The picture shows all 686 real questions as squares: 453 old bank in cream, 225 added in volt, then 99% and "678 of 686 questions · 13 subjects"; the 8 not covered stay hollow. 76.6 s, label "MockMob walkthrough, 77 seconds", nine chapters unchanged. Film project `MockMob-promo-film` commit 566c5d4 (Hero16v12; `docs/HERO-V12-PLAN.md`). v10 files stay in public/video for roll-back. "100%" or "every single question" would be false: never write them.
