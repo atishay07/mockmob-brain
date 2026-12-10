@@ -1,0 +1,23 @@
+{
+  "id": "20261210T201424.599262Z-e66e14dc",
+  "observed_at": "2026-12-10T20:14:24.599262+00:00",
+  "agent": "claude-auto",
+  "task": "Auto-capture: claude session 6f59850f",
+  "status": "paused",
+  "done": "Auto-captured at PreCompact. Turns: 1. Last message: The CUET 2027 bulletin is not out, and the \"3 subjects instead of 4\" change is Delhi University's merit rule, which is approved but not yet final. Nothing was built or deployed in this session; the plan is written and waits on your word.\n\n## What has actually changed\n\n**NTA (CUET 2027):** nothing is published. NTA's new site says the details \"are yet to be published by NTA\", and the old CUET site ",
+  "next": "Unverified auto-capture. Read the session transcript and live repo state before continuing.",
+  "blockers": [],
+  "evidence": [
+    "C:\\Users\\atish\\.claude\\projects\\C--Users-atish-Desktop-mockmob-copy\\6f59850f-3638-49a5-ab83-f969c091b081.jsonl"
+  ],
+  "touched_files": [
+    "C:\\Users\\atish\\mockmob-brain\\docs\\PLAN-2026-12-11-CUET-2027-DU-CHANGES.md",
+    "C:\\Users\\atish\\mockmob-brain\\docs\\NOW.md",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1116-next\\tmp\\1211-rules\\apply.py",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1116-next\\src\\lib\\du\\meritChange.mjs"
+  ],
+  "verification": "auto-captured by hook; not agent-verified",
+  "cost_and_pending_requests": "unknown; hook does not see provider receipts",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
