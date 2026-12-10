@@ -1,0 +1,27 @@
+{
+  "id": "20261210T200840.570345Z-93a58962",
+  "observed_at": "2026-12-10T20:08:40.571345+00:00",
+  "agent": "claude-code Fable 5.2",
+  "task": "Launch readiness review and the CUET 2027 / DU 2027-28 change plan (owner 11 Dec 2026, ledger LK438)",
+  "status": "paused",
+  "done": "Research and plan only; nothing built, nothing deployed. Facts checked 11 Dec 2026 about 1:45 am IST: (1) NTA has NOT published the CUET UG 2027 bulletin; nta.gov.in/exams/cuet says details are yet to be published; a four-subject cap, one-day exam and 40-question papers are press reports only. (2) The owner's \"3 subjects instead of 4\" is DU's merit rule: press reports say the Academic Council approved best three CUET papers (out of 750, no CUET language score needed, at most two languages, GAT for some commerce courses) on 27 Nov 2026; Executive Council meets 11 Dec 2026; DU has published no notice and no programme-wise combinations. (3) Live is still main fdc30d686 from 26 Nov, deployment READY, key pages 200, no commits since. (4) Code map: the 1000 scale and the one-language-plus-three-domains shape sit in about ten files (CutoffCalculator.jsx, lib/colleges/cutoffs.mjs, data/compass_projection.js, CompassLadder.jsx, CompassPro, EligibilityTeaser, TodayColleges, MyColleges, lib/du/eligibility.js and combos.js, public/du/2026 data, about 135 du-cutoffs pages, /cuet-2027, /cuet-subject-combination); the subject cap is one constant in src/lib/cuetRules.mjs. Plan written with three phases and the launch list.",
+  "next": "Wait for the owner's word on: start Phase 1 now (one rules file with no visible change, a dated sourced passage on what is changing, a daily check of the official NTA and DU pages) or wait for DU's notice; how a 2026 cutoff reads on a 750 scale (recommended: real 2026 figure plus its share of the top score, the 750 equivalent named as a conversion); the wording. Then Phase 2 on DU's notice and Phase 3 on the NTA bulletin (likely early January 2027). Re-check the DU Executive Council outcome before writing any copy. Still to check for Phase 2: the Flutter app's Colleges screens, Ask Mobi's CUET facts, student emails, Play screenshots. Disk is 83 GB free, 117 GB under the 200 GB floor: clean up before any build or render.",
+  "blockers": [],
+  "evidence": [
+    "mockmob-brain/docs/PLAN-2026-12-11-CUET-2027-DU-CHANGES.md",
+    "mockmob-brain/docs/NOW.md top block 11 Dec 2026",
+    "OWNER-MASTER-LEDGER.md row LK438",
+    "https://nta.gov.in/exams/cuet/ read directly 11 Dec 2026",
+    "Vercel production dpl_J225fZn6Uu2CXwaJPam8RNF1mKq7 READY on fdc30d686",
+    "Supabase organization plan: free; security advisor: leaked-password protection off; nslookup _dmarc.mockmob.in: no record"
+  ],
+  "touched_files": [
+    "C:/Users/atish/mockmob-brain/docs/PLAN-2026-12-11-CUET-2027-DU-CHANGES.md",
+    "C:/Users/atish/mockmob-brain/docs/NOW.md",
+    "C:/Users/atish/mockmob-brain/docs/OWNER-MASTER-LEDGER.md"
+  ],
+  "verification": "Official pages read directly (NTA) or through a fetch agent (cuet.nta.nic.in, admission.uod.ac.in). DU details are press reports only, not a DU notice. Not checked: the DU Executive Council outcome, Vercel plan, Razorpay webhook, the 20 Oct deletion request (a read-only database query was denied in auto mode), the Play Console, the Flutter app code. No tests run; no code changed.",
+  "cost_and_pending_requests": "No paid model calls or generation. Three low-effort web-fetch agents.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
