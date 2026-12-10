@@ -2,6 +2,20 @@
 
 **Before any UI work, read `UI-AUDIT-LOG.md` (this folder): what has already been looked at, what holds, what was fixed, what is open, and how to capture screens fast. Add your own findings to it. (Owner, 12 Nov 2026.)**
 
+## 11 Dec 2026, about 2:10 am IST: Phase 1 of the CUET 2027 / DU plan BUILT on branch web/1211-rules (5fd017f9c), NOT live; LIVE is still main fdc30d686
+
+Owner: "Start Phase 1" (LK438). Done by the orchestrator (Claude Fable 5.2), in wt-1116-next:
+- One rules file. `src/lib/cuetRules.mjs` now holds the paper (50 questions, 60 minutes, +5 / -1, 250 a paper) and DU's merit scale (four papers, one language, out of 1000, 2026-27). Mock modes, the NTA selector, the scorers, Sunday Mock, Mob games, the projection (`projectTotal(papers, rule)`) and the college lines read it. The reported 2027-28 rule is recorded as `DU_MERIT_PENDING` (three papers, out of 750) and computes nothing. No figure a student sees changed.
+- One passage. `src/lib/du/meritChange.mjs` is the only copy: a section and a question on /cuet-2027, a question and a link on the combination planner, a line, a link and a question on the cutoff calculator. It says The Tribune reported the Academic Council's approval on 28 Nov 2026, that DU has not published the rule, and that every cutoff on MockMob is the 2026 figure out of 1000. **The wording waits for the owner's approval; nothing is pushed.**
+- Test `data/tests/cuet_rules_one_place.test.mjs` (in test:subjects) locks the values, the readers and the wording.
+- Daily check. Scheduled task `cuet-du-official-watch` runs at about 9:13 am every day while the Claude app is open: reads nta.gov.in/exams/cuet, cuet.nta.nic.in, admission.uod.ac.in and du.ac.in, reports NO CHANGE or CHANGE; read-only.
+- Checks: gate tmp/gate2.sh: 23 suites clean on the first run, test:app had 2 source-string tests to update (pub_d_1119, practice_parity_1020), then 1799 pass; eslint clean; webpack and Turbopack builds exit 0. After one small CSS rule was added, test:app, subjects, du, nta, mob, today and eslint were run again and pass; the two builds were not run again. Looked at the three pages at 375 wide in Day and Night and at 1440 in Day and Night: no sideways scroll, links 44 px tall.
+- Found, not caused by this work: `landing_checklist_1104` L-024 fails on live main too, on the coverage line "It is not a prediction." (coverageWords.mjs, 24 Nov). Left as is; the owner's call.
+- DU Executive Council (11 Dec): no outcome reported yet at 2 am.
+- Disk: C: has 82 GB free, 118 GB under the 200 GB floor. Not MockMob build output (none left). Biggest: Desktop/MockMob-promo-film 40 GB, Downloads 20 GB, AI OS 18 GB, five "Untitled" videos on the Desktop about 19 GB, Documents 12 GB. Nothing deleted; all of it needs the owner's word.
+
+Next: owner approves or edits the wording, then full gate again and push to main. Phase 2 starts only on DU's own notice, Phase 3 on NTA's bulletin.
+
 ## 11 Dec 2026, about 2 am IST: LIVE = main fdc30d686 (unchanged since 26 Nov). Launch review and the CUET 2027 / DU plan written; nothing built
 - Read first: `PLAN-2026-12-11-CUET-2027-DU-CHANGES.md` (facts, where the rules sit in the code, three phases, launch list, his decisions).
 - **NTA's CUET UG 2027 bulletin is NOT out** (nta.gov.in/exams/cuet read directly: "yet to be published"). A four-subject cap and shorter papers are press reports only.

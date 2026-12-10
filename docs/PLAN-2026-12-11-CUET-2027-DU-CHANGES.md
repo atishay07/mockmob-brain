@@ -47,6 +47,8 @@ NTA rules:
 ## 3. The plan
 
 ### Phase 1: now, before anything is final (about one working session)
+
+> **Status, 11 Dec 2026, about 2:10 am IST:** Phase 1 is built on branch `web/1211-rules` (5fd017f9c) and is not live; the wording of the passage waits for the owner. The daily check is running as scheduled task `cuet-du-official-watch`.
 Nothing on the site is false today, because every rule is labelled as the 2026 rule. Two things are still worth doing now.
 
 1. One rules file. Move the DU merit rule (papers counted, top score, language needed, most languages) and the paper shape (questions, minutes, marks) beside the subject cap in `src/lib/cuetRules.mjs`, and make the files in section 2 read from it. Nothing a student sees changes. Tests hold the 2026 values. After this, each later phase is a small, safe change.
