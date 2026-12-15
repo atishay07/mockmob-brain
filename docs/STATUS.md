@@ -1,3 +1,9 @@
+## 16 Dec 2026 (about 3:20 am IST) — a calmer Today (Saksham's PR #1) plus a press fix: web live
+
+- Live: main a125a47eb (was fdc30d686; rollback dpl_J225fZn6Uu2CXwaJPam8RNF1mKq7). ea10186aa merges PR #1 (f3a10115d: today.css only, the one-outline Ask Mobi + Daily Five list, tighter phone first screen, the fresh account's colleges label read out only, the streak key outlined from 1100 px). a125a47eb: a pressed row in that list takes `--a-raised-2` instead of shrinking, so the shared outline holds.
+- Verified: test:today 147, test:dock 62 + 1 skipped, test:home-next 24 (0 failures); eslint clean on src/components/today; Vercel preview dpl_2KBCiFm1STAKiZX9nYHvq481UevY READY before main; production dpl_DJBSzwGZbMNU4Ybdo5XWgATbMqBe READY on www.mockmob.in; the live CSS carries the new rules; /today, /, /login, /pricing 200.
+- Unresolved: no signed-in Today seen on a real phone; 360 x 640 lead key still 14 px under the dock; GitHub "Lint and tests" red on main since 23 Nov (Node 22 vs 24 in bring_mistake_1116, Saksham's CI handover).
+
 ## 13 Nov 2026 (about 1:35 am IST) — round 14: guest Ask Mobi (real model calls), the phone companion, the visual pass: web live
 
 - Live: main 38a09a4e7 (was a218cb9a4; rollback dpl_A8w9FmNKKAMmeJnknspWD5LHjuFY). New public route `POST /api/mobi/guest`, a paid model behind the runtime reservation (no user) and three database limits; worst case ₹0.13 a visitor, about ₹42 a day site-wide. Kill switch `GUEST_MOBI_ENABLED=false`.

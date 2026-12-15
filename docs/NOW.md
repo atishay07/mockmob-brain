@@ -2,6 +2,17 @@
 
 **Before any UI work, read `UI-AUDIT-LOG.md` (this folder): what has already been looked at, what holds, what was fixed, what is open, and how to capture screens fast. Add your own findings to it. (Owner, 12 Nov 2026.)**
 
+## 16 Dec 2026, about 3:20 am IST: LIVE = main a125a47eb (Saksham's calmer Today, PR #1, merged); rollback = fdc30d686 (dpl_J225fZn6Uu2CXwaJPam8RNF1mKq7)
+
+Owner, after seeing the preview: "commit everything to the main branch and make it live" (16 Dec).
+- ea10186aa merges PR #1 (f3a10115d, Saksham) with a merge commit, as Saksham asked, so GitHub counts PR #1 as merged. a125a47eb on top (owner's agent): in the new one-outline list (Ask Mobi + Daily Five) a pressed row no longer shrinks (scale 0.985 pulled its sides inside the shared outline); it takes `--a-raised-2` instead. A lone Ask Mobi row keeps its scale.
+- Authored as the owner's Vercel account email (per commit, global git config NOT changed). Merge commit + Co-Authored-By trailer were accepted: preview dpl_2KBCiFm1STAKiZX9nYHvq481UevY READY, then production dpl_DJBSzwGZbMNU4Ybdo5XWgATbMqBe READY on www.mockmob.in.
+- Checks: test:today 147/147, test:dock 62 + 1 skipped, test:home-next 24/24, eslint on src/components/today clean, lightningcss parse 0 warnings. Saksham's own run: lint, build, the same suites, 8 widths in Night and Day. On www: /today, /, /login, /pricing answer 200; the live CSS chunk carries both the PR's rules and the press rule.
+- Not checked: a signed-in Today on a real phone; 360 x 640 still leaves the lead key 14 px under the dock (was 54 px under), per Saksham's measurement. GitHub "Lint and tests" was already red on main before this (see Saksham's CI handover); not touched.
+- Removed: remote preview/1216-today and preview/1216-today-ship, worktree wt-1216-today. Saksham's branch web/1216-today-clean left for him.
+- Git identity on this PC is still the placeholder email: any future push to main authored with it is BLOCKED by Vercel. Commit with `-c user.email=<owner's Vercel email>` until the owner decides on the global setting.
+- Disk: C: 73 GB free, 127 GB under the 200 GB floor; nothing safe left to delete in this task.
+
 ## 11 Dec 2026, about 2:10 am IST: Phase 1 of the CUET 2027 / DU plan BUILT on branch web/1211-rules (5fd017f9c), NOT live; LIVE is still main fdc30d686
 
 Owner: "Start Phase 1" (LK438). Done by the orchestrator (Claude Fable 5.2), in wt-1116-next:
