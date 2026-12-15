@@ -4,12 +4,19 @@
   "session": "4ea15256-88eb-4072-8fdf-947a51546cb8",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-15T20:31:54.395360+00:00",
-  "last_active": "2026-12-15T21:01:40.431707+00:00",
+  "last_active": "2026-12-15T21:11:46.315924+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
   "task": "",
   "touched": [
-    "src/lib/server/factory/demoFixtures.mjs"
+    "src/lib/server/factory/demoFixtures.mjs",
+    "src/app/api/admin/factory/demo/[...path]/route.js",
+    "src/app/api/admin/factory/demo/route.js",
+    "src/components/admin/factory/factory.css",
+    "src/components/admin/factory/factoryWords.mjs",
+    "src/components/admin/factory/FactoryFrame.jsx",
+    "src/components/admin/factory/parts.jsx",
+    "src/components/admin/factory/QuestionPaper.jsx"
   ]
 }
