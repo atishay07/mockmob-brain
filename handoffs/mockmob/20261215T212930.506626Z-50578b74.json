@@ -1,0 +1,19 @@
+{
+  "id": "20261215T212930.506626Z-50578b74",
+  "observed_at": "2026-12-15T21:29:30.507500+00:00",
+  "agent": "claude-code (Saksham, CTO)",
+  "task": "CI finding: \"Lint and tests\" is red on main, not caused by pull request #1",
+  "status": "paused",
+  "done": "Read the failed \"Web tests\" run on atishay07/mockmob#1 (head f3a10115) and compared it with main. Nothing was changed or pushed. The failure is the step \"Test learning\": 455 tests, 443 pass, 0 fail, 12 cancelled, all in data/tests/bring_mistake_1116.test.mjs, from \"a stalled live-chapter read gives up after its wait\" onward, each with \"Promise resolution is still pending but the event loop has already resolved\". The run for main's head fdc30d68 (26 Nov) fails the same step with the same totals and the same 12 tests, and so do the five runs on main before it (23 to 26 Nov). Pull request #1 only touches today.css and docs/brain/STATUS.md.",
+  "next": "Fix CI in its own branch and pull request (proposed to Saksham as a separate session, not started). The workflow pins Node 22; the same test file passes 46 of 46 on Node 24.15 locally, so the likely cause is a Node 22 versus 24 difference in that test's stalled-read wait. Unverified: not yet reproduced on Node 22. Options: make the test version-independent, or move the workflow to Node 24 and add .nvmrc. Pull request #1 still waits on Atish's review and merge.",
+  "blockers": [],
+  "evidence": [
+    "Last six Web tests runs on main, 23 to 26 Nov 2026: all conclusion failure",
+    "PR run steps: Lint, Test app, Test recovery, Test auth, Test NTA, Test DU, Test study all success; only Test learning failed"
+  ],
+  "touched_files": [],
+  "verification": "gh run view 49647063739 (PR) and 45802366678 (main): step lists and failed-step logs compared; the 12 cancelled test names are identical. Local: node --test data/tests/bring_mistake_1116.test.mjs on Node 24.15 passes 46/46.",
+  "cost_and_pending_requests": "",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "saksham"
+}
