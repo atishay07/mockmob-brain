@@ -1,0 +1,29 @@
+{
+  "id": "20261215T232030.494667Z-4d52e383",
+  "observed_at": "2026-12-15T23:20:30.494667+00:00",
+  "agent": "claude-auto",
+  "task": "Auto-capture: claude session ab353ec8",
+  "status": "paused",
+  "done": "Auto-captured at SessionEnd. Turns: 1. Last message: All 22 findings are triaged. 18 were real and are fixed, each with a test that I ran against the pre-fix code (HEAD, in a throwaway copy, since deleted): every new test fails there for the intended reason and passes now. The other 4 are explained below and not fixed. Nothing is committed.\n\n**Structural changes**\n- **Reserving claims the call (SQL):** `qf_reserve` now holds the money and moves the ",
+  "next": "Unverified auto-capture. Read the session transcript and live repo state before continuing.",
+  "blockers": [],
+  "evidence": [
+    "C:\\Users\\atish\\.claude\\projects\\C--Users-atish-Desktop-mockmob-copy-mockmob-copy\\ab353ec8-44b1-4059-9a8f-762a5eeca8e0.jsonl"
+  ],
+  "touched_files": [
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\supabase\\migrations\\20261216120000_question_factory_cloud.sql",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\src\\lib\\server\\factory\\store.mjs",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\src\\lib\\server\\factory\\memoryStore.mjs",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\src\\lib\\server\\factory\\executor.mjs",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\src\\lib\\server\\factory\\tick.mjs",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\data\\tests\\factory_db.test.mjs",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\data\\tests\\factory_store.test.mjs",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\data\\tests\\factory_tick.test.mjs",
+    "C:\\Users\\atish\\AppData\\Local\\Temp\\claude\\59f078c41ccdcd91\\ab353ec8-44b1-4059-9a8f-762a5eeca8e0\\scratchpad\\oldcheck.py",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\data\\tests\\factory_executor.test.mjs"
+  ],
+  "verification": "auto-captured by hook; not agent-verified",
+  "cost_and_pending_requests": "unknown; hook does not see provider receipts",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
