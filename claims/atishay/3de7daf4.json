@@ -4,7 +4,7 @@
   "session": "3de7daf4-1585-467a-933a-9ab3df662547",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-15T20:29:18.761921+00:00",
-  "last_active": "2026-12-15T21:06:15.359782+00:00",
+  "last_active": "2026-12-15T21:16:29.836536+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
@@ -32,9 +32,12 @@
     "src/app/api/admin/factory/tick/route.js",
     "src/app/api/internal/factory/tick/route.js",
     "src/app/api/admin/factory/items/[id]/route.js",
-    "data/tests/factory_fakes.mjs",
     "src/lib/server/factory/tick.mjs",
+    "data/tests/factory_pg_client.mjs",
+    "data/tests/factory_store.test.mjs",
+    "data/tests/factory_fakes.mjs",
     "data/tests/factory_tick.test.mjs",
-    "data/tests/factory_pg_client.mjs"
+    "data/tests/factory_db.test.mjs",
+    "data/tests/factory_routes.test.mjs"
   ]
 }
