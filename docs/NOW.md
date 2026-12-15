@@ -2,6 +2,16 @@
 
 **Before any UI work, read `UI-AUDIT-LOG.md` (this folder): what has already been looked at, what holds, what was fixed, what is open, and how to capture screens fast. Add your own findings to it. (Owner, 12 Nov 2026.)**
 
+## 16 Dec 2026, about 5 am IST: Question factory (cloud) BUILT and tested on the real API, branch factory/1216-cloud, NOT merged, NOT live (owner's agent, Claude Opus 5.5)
+
+Owner (16 Dec): a question pipeline he can run and watch from his phone on the Anthropic API, stronger than the Haiku-judged waves, real CUET papers as the reference, a loop that finds its own mistakes. Cost not the main constraint ("reasonable").
+- Where: worktree wt-1216-factory, branch factory/1216-cloud (base fdc30d686; main has moved to a125a47eb, so it needs a merge). Contract docs/factory/SPEC.md; go-live steps docs/factory/DEPLOY.md (migration, seed, FACTORY_ANTHROPIC_API_KEY on Vercel, pg_cron heartbeat, merge). Panel /admin/factory (owner only). Nothing applied to production.
+- Tested with scripts/factory/local.mjs: the exact cloud code (store, SQL ledger, tick, engine, executor) on a local PGlite file, on the owner's API key (kept only in the git-ignored wt-1216-factory/.env.factory.local), under a USD 60 ledger cap he agreed to. About USD 41 spent.
+- Results: 2 checker tests (82 known cases): every planted defect refused, each on its own gate; no control refused on its key; a real NTA 2026 PolSci question found genuinely ambiguous (Modi did visit China in 2017). 2 generation runs, 60 questions in 12 chapters: 53 approved, 27 of 27 audited clean, USD 0.30 to 0.39 per approved question in live mode (batch is half). The real-or-ours judge still picks most of ours out, now on substance (generic phrasing vs NCERT's own sentences, over-engineered distractors).
+- Improvement loop ran 3 times on the API: lesson too long (prompt fixed), honest no_change, then a real proposal (author lesson against test-wise shortcuts) whose 72-item trial was cancelled to stay under the cap; a 3x4 trial is next.
+- Independent reviews on other accounts: Review B (engine) 13 findings, fixed and committed; Review A (tick/ledger, Codex) 22 findings, being fixed by a delegate (uncommitted in the worktree at the time of writing).
+- Commits on the branch use the placeholder git email; re-author with the owner's Vercel email before pushing to main.
+
 ## 16 Dec 2026, about 3:20 am IST: LIVE = main a125a47eb (Saksham's calmer Today, PR #1, merged); rollback = fdc30d686 (dpl_J225fZn6Uu2CXwaJPam8RNF1mKq7)
 
 Owner, after seeing the preview: "commit everything to the main branch and make it live" (16 Dec).
