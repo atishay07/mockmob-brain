@@ -1,0 +1,18 @@
+{
+  "id": "20261215T194442.775329Z-15956c6a",
+  "observed_at": "2026-12-15T19:44:42.775329+00:00",
+  "agent": "claude-auto",
+  "task": "Auto-capture: claude session 978497a1",
+  "status": "paused",
+  "done": "Auto-captured at Stop. Turns: 3. Last message: Only partly. Saksham can pull from the brain, but nothing he has written has ever reached it.\n\n**Pulling: works.**\n`atishay07/mockmob-brain` is public, so anyone can download it without signing in. His screenshot shows he pulled a copy. It was five weeks out of date, because the automatic pull only runs when Claude Code is opened in `~/mockmob`.\n\n**Committing and pushing: not working.**\n- I read t",
+  "next": "Unverified auto-capture. Read the session transcript and live repo state before continuing.",
+  "blockers": [],
+  "evidence": [
+    "C:\\Users\\atish\\.claude\\projects\\C--Users-atish-Desktop-mockmob-copy\\978497a1-d291-4803-9953-8f0d68559721.jsonl"
+  ],
+  "touched_files": [],
+  "verification": "auto-captured by hook; not agent-verified",
+  "cost_and_pending_requests": "unknown; hook does not see provider receipts",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
