@@ -1,0 +1,20 @@
+{
+  "id": "20261215T233435.349947Z-a7f8b17d",
+  "observed_at": "2026-12-15T23:34:35.349947+00:00",
+  "agent": "claude-code Opus 5.5 (account 2, thread 9f3cd27a)",
+  "task": "Cloud question factory (owner 16 Dec 2026): build, test on the Anthropic API, improvement loop",
+  "status": "active",
+  "done": "Branch factory/1216-cloud (worktree wt-1216-factory), not merged, not live. Since the 04:05 checkpoint: Review B (engine) 13 findings fixed (048aee844); Review A (tick/ledger, Codex) 22 findings, 18 real, fixed by a Support-account delegate and reviewed+committed (5dd663767: qf_reserve claims the call, qf_settle writes the outcome, wake triggers); craft notes feed the loop (8d3e79673); analyst sees rejected proposals (8d83798ac); trial duplicate bug fixed (1264d999e, 0ff73eb8c); planner changes refused untried (9e845c9f0); SPEC and DEPLOY updated. API: generation 2 (25/30 approved, 13/13 audited clean, USD 9.77), improve cycles 2-4 (no_change; author lesson trial cancelled at default size to protect the cap; planner-lesson 3x4 trial exposed the duplicate bug).",
+  "next": "Owner: approve more API budget to trial the author lesson (3x4 or 4x4, USD 10-15) and keep the loop running; go live per docs/factory/DEPLOY.md (needs merge with main a125a47eb and re-author with owner's Vercel email). Pending: panel helper thread 'Factory: phone control panel' (Support account) still running; review and commit its src/components/admin/factory + demoFixtures changes when it reports. Future: per-arm planning so planner changes can be trialled.",
+  "blockers": [],
+  "evidence": [
+    "node --test data/tests/factory_*.test.mjs: 166/166 pass; eslint clean; local ledger tmp/factory-local/db: spent 45.898340, held 2.404025 of cap 60"
+  ],
+  "touched_files": [
+    "src/lib/factory/*, src/lib/server/factory/*, supabase/migrations|undo|dryrun/20261216120000_*, data/tests/factory_*, scripts/factory/local.mjs, docs/factory/SPEC.md, docs/factory/DEPLOY.md, mockmob-brain/docs/NOW.md"
+  ],
+  "verification": "Real API runs via scripts/factory/local.mjs; counts above read from the local DB",
+  "cost_and_pending_requests": "USD 45.90 spent + 2.40 held on owner's key (factory ledger cap 60)",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
