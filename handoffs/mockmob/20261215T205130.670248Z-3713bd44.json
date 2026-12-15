@@ -1,0 +1,24 @@
+{
+  "id": "20261215T205130.670248Z-3713bd44",
+  "observed_at": "2026-12-15T20:51:30.670809+00:00",
+  "agent": "claude-code (Saksham, CTO)",
+  "task": "Today page declutter (website), branch web/1216-today-clean",
+  "status": "paused",
+  "done": "CSS-only pass appended to src/components/today/today.css (59 lines added, nothing removed, no JSX change). Nothing on Today is deleted, hidden or reordered. (1) Phone first screen: greeting, colleges strip and streak line give up spare air and the lead figure steps from 112 to 88 px, so the lead key clears the dock at 390x844 (was 23 px under it; now 66 px clear). (2) Ask Mobi and Daily Five rows are one outlined list with a hairline between them, not two cards. (3) Phones: 32 px between sections (was 40), streak panel slightly tighter. (4) Fresh account: the colleges strip's \"Your colleges\" label is screen-reader only, because the line under it says \"Choose your colleges\". (5) From 1100 px the streak's \"Do today's five\" key is an outline, so the lead key is the only volt key on the first desktop screen (W-075). Not committed, not pushed, no PR yet.",
+  "next": "Waiting on Saksham to approve committing and opening a PR for Atish to merge (merge commit, not squash). Atish to rule on: the outlined streak key on desktop; the screen-reader-only strip label; U12 (two colleges offers on Today), left untouched. 360x640 phones still show only about half of the lead key above the dock (26 px under, was 54 px under).",
+  "blockers": [
+    "No staging .env.local yet, so the page was checked only through the dev-only fixture preview, not against real data or a signed-in account"
+  ],
+  "evidence": [
+    "Lead key bottom vs dock top, free/ready fixture: 390x844 791/768 before, 702/768 after; 360x740 681/664 before, 653/664 after; 375x667 600/591 before, 572/591 after; 360x640 618/564 before, 590/564 after",
+    "New student: 390x844 753/768 before, 688/768 after; 360x640 604/564 before, 600/564 after",
+    "Phone page length at 390 px: 3906 px before, 3711 px after"
+  ],
+  "touched_files": [
+    "src/components/today/today.css"
+  ],
+  "verification": "Node 24.15. npm run lint: exit 0. npm run build: exit 0. test:today 147/147, test:dock 62 pass + 1 skipped, test:home-next 24/24 (same as clean main). Wider sweep of every test file that names Today sources: 6,486 tests, 22 fail; the 15 failing files (landing, pricing, pipeline, authored) fail the same way on clean main with the change stashed, so none come from this change. Rendered through /preview/arena?view=today at 320, 375, 390, 430, 768, 1280, 1440 and 1920 px in Night and Day: no horizontal overflow at any width. Also checked a new student, Pro, long content and a 30-day streak at 390 px.",
+  "cost_and_pending_requests": "",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "saksham"
+}
