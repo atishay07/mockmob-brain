@@ -1,0 +1,20 @@
+{
+  "id": "20261215T223543.569736Z-0ad9d8fb",
+  "observed_at": "2026-12-15T22:35:43.569736+00:00",
+  "agent": "claude-code Opus 5.5 (account 2, thread 9f3cd27a)",
+  "task": "Cloud question factory (owner 16 Dec 2026): build, test on the Anthropic API, improvement loop",
+  "status": "active",
+  "done": "Branch factory/1216-cloud in worktree C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory (not pushed, not merged). Committed: DB layer+tick+owner API (64e8f471d), phone panel /admin/factory (cb3a43fe4), reference data: 725 real CUET 2026 Qs, 2024 Book A, benchmark, NCERT text index (2a34dde9f), calibration draws every kind + neutral layout for real-or-ours (2981cf668), tick fix: run that changes phase is re-examined (d23e43ed1; generate runs stalled in auditing before), local runner scripts/factory/local.mjs on real API with PGlite ledger, type mix from real 2026 papers + 4-statement rule (f68f0a874), checker-test lessons: real Qs exempt from answer-as-data, 40 flawed retired-factory controls retired, passage bounds 60/400 words (26762953c). Owner gave an API key (stored only in git-ignored wt-1216-factory/.env.factory.local) with a USD 60 local ledger cap. API runs: smoke 2 Qs (USD 0.97, both approved+audit clean), checker test 1 (37 cases, USD 7.84: 18/18 planted defects refused with their own gate named; real NTA 2026 PolSci Q found genuinely ambiguous: Modi did visit China in 2017).",
+  "next": "Running now: generation 1 (6 chapters x5, audit 50%) and checker test 2 (45 cases). Then: read results, improve author/fit prompts, run an improve cycle (analyst -> challenger playbook -> trial), report to owner. Owner deploy needs: apply supabase/migrations/20261216120000_question_factory_cloud.sql, seed (scripts/factory/seed.mjs --expect-project), env FACTORY_ANTHROPIC_API_KEY + CRON_SECRET on Vercel, vault secrets + heartbeat migration 20261216121000, merge branch. Codex review of tick/ledger delegated (thread: Review: cloud question factory tick and ledger).",
+  "blockers": [],
+  "evidence": [
+    "node --test data/tests/factory_*.test.mjs: all pass (last full run 127, more added since); local.mjs status/report in worktree; logs tmp/factory-local/*.log"
+  ],
+  "touched_files": [
+    "src/lib/factory/*, src/lib/server/factory/*, src/app/admin/factory/*, src/app/api/admin/factory/*, src/app/api/internal/factory/*, supabase/migrations/2026121612*, scripts/factory/*, data/factory/*, data/tests/factory_*"
+  ],
+  "verification": "Real API: 4 models reachable; spent USD 8.81 of 60 before generation 1",
+  "cost_and_pending_requests": "USD 8.81 API so far (factory ledger), owner's key",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
