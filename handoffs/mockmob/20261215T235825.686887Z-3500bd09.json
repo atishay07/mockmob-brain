@@ -1,0 +1,27 @@
+{
+  "id": "20261215T235825.686887Z-3500bd09",
+  "observed_at": "2026-12-15T23:58:25.686887+00:00",
+  "agent": "claude-code Fable 5.2 (design sub-agent, factory panel)",
+  "task": "Owner's control panel for the cloud question factory (/admin/factory), built and browser-verified in demo mode, worktree wt-1216-factory, branch factory/1216-cloud",
+  "status": "complete",
+  "done": "Seven screens (overview, new run, run, question, shelf, learning, settings), the demo route and a demo world built from the factory's own decide(), trialDecision() and estimateRun(). The lead committed an early unverified draft at cb3a43fe4 (03:30). Since then I aligned the panel and the demo to the real API in src/lib/server/factory/api.mjs (answers of pause/settings, estimate request form, state filter, budget holds, heartbeat note codes, publish and flag answers) and removed a client import of decide.mjs that pulled node:crypto into the browser bundle and broke the question page. Those fixes are UNCOMMITTED in the worktree: 12 modified files under src/components/admin/factory, src/lib/server/factory/demoFixtures.mjs, src/app/api/admin/factory/demo/route.js, plus new data/tests/factory_panel.test.mjs.",
+  "next": "Lead commits the uncommitted panel fixes and the new test (I was told not to run git add or commit). Then check the panel once against the real database routes while signed in, which demo mode cannot show. Decide the open contract points listed in my report (state filter for in-progress, heartbeat ok meaning with the panel's tick, cycle estimate, which limit a trial inherits).",
+  "blockers": [],
+  "evidence": [
+    "wt-1216-factory/tmp/factory-ui/*.png (70 screenshots, not committed)",
+    "wt-1216-factory/data/tests/factory_panel.test.mjs",
+    "git status in wt-1216-factory: 12 modified panel files + 1 new test, uncommitted"
+  ],
+  "touched_files": [
+    "src/app/admin/factory/**",
+    "src/components/admin/factory/**",
+    "src/app/api/admin/factory/demo/**",
+    "src/lib/server/factory/demoFixtures.mjs",
+    "data/tests/factory_panel.test.mjs",
+    "src/app/admin/AdminDashboardClient.jsx (one link)"
+  ],
+  "verification": "Real headless Chrome through playwright-core, dev server with FACTORY_DEMO=1 on webpack (Turbopack rejects the node_modules junction): 76 full-page captures at 375x812 and 1440x900, Day and Night, full and empty worlds; a 360 px pass with no element wider than the screen; no console errors; 85 of 85 click-through checks with real pointer events (start, pause, resume, cancel, filter, open, flag, publish, withdraw, promote, reject, every setting, keyboard focus rings, polling every 10 s and paused when hidden, panel tick at most once per 30 s, reduced motion, server unreachable and recovery, first-run empty world); touch targets all 44 px or more. node --test data/tests/factory_panel.test.mjs: 13 pass. eslint on the panel paths: clean. Not verified: the real routes with a database and sign-in, a physical phone, Safari, a screen reader, next build.",
+  "cost_and_pending_requests": "No paid model calls. Dev build folders deleted; 24 MB of screenshots left in tmp/factory-ui.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
