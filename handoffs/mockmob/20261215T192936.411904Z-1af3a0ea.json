@@ -1,0 +1,18 @@
+{
+  "id": "20261215T192936.411904Z-1af3a0ea",
+  "observed_at": "2026-12-15T19:29:36.411904+00:00",
+  "agent": "claude-auto",
+  "task": "Auto-capture: claude session aed63f39",
+  "status": "paused",
+  "done": "Auto-captured at SessionEnd. Turns: 1. Last message: NO CHANGE\n\n**NTA (checked 16 Dec 2026, about 12:45 am)**\n- https://nta.gov.in/exams/cuet/ still says \"Details for the next examination (dates, mode, duration, marking, languages, fee) are yet to be published by NTA\". Mode, Test Structure, Marking and Fee all read \"Yet to be announced\". The only bulletin listed is the 2026 one.\n- https://cuet.nta.nic.in shows 2026 items only (score card, toppers, f",
+  "next": "Unverified auto-capture. Read the session transcript and live repo state before continuing.",
+  "blockers": [],
+  "evidence": [
+    "C:\\Users\\atish\\.claude\\projects\\C--Users-atish-Desktop-mockmob-copy\\aed63f39-6ef1-429f-8c8c-ed22725b6ccd.jsonl"
+  ],
+  "touched_files": [],
+  "verification": "auto-captured by hook; not agent-verified",
+  "cost_and_pending_requests": "unknown; hook does not see provider receipts",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
