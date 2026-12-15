@@ -4,7 +4,7 @@
   "session": "187df009-7ea9-47be-b446-ed0a192b5147",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-15T20:10:20.281424+00:00",
-  "last_active": "2026-12-15T20:55:23.834706+00:00",
+  "last_active": "2026-12-15T21:06:48.866022+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
@@ -20,6 +20,13 @@
     "src/lib/factory/rsi.mjs",
     "src/lib/factory/engine.mjs",
     "data/tests/factory_core.test.mjs",
-    "data/nta_db_scores.js"
+    "data/nta_db_scores.js",
+    "src/lib/server/factory/publish.mjs",
+    "src/lib/factory/row.mjs",
+    "data/tests/factory_publish.test.mjs",
+    "scripts/factory/pilot.mjs",
+    "tmp/factory-pilot/pilot1/inbox/cdc41fc1-315f-4bd6-ae27-d8ebcb25f07d.json",
+    "tmp/factory-pilot/pilot1/inbox/b19dd3c1-a3b4-46ab-bfd2-58a7cfc06ac8.json",
+    "tmp/factory-pilot/pilot1/inbox/083a1022-1a99-4366-8841-2597fde6909a.json"
   ]
 }
