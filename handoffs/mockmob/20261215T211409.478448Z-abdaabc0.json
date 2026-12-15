@@ -1,0 +1,23 @@
+{
+  "id": "20261215T211409.478448Z-abdaabc0",
+  "observed_at": "2026-12-15T21:14:09.478448+00:00",
+  "agent": "claude-code Opus 5.5 (session 978497a1)",
+  "task": "Preview link for Saksham's Today declutter (PR #1, web/1216-today-clean) for the owner to compare with live Today",
+  "status": "active",
+  "done": "Pushed branch preview/1216-today (a4c492805: one owner-signed commit, same tree as f3a10115d on top of main fdc30d686). Vercel preview dpl_DPNoNUD4dGDDq2dL1Gaz7xCLs748 READY at mockmob-git-preview-1216-today-atishay07s-projects.vercel.app (behind Vercel login). main untouched, PR #1 not merged. Finding: the owner's git user.email on this PC (global and repo) is the placeholder your-email@example.com; since the repo went private, Vercel blocks commits with that author, including the owner's own (dpl_EFjJrSDP4n4USJcKDxL2K5zXqVSy BLOCKED, errorLink team-configuration). Signing with the owner's Vercel account email built fine. The merge-commit route (e29c45c96, preview/1216-today-clean, deleted) was also blocked.",
+  "next": "Owner compares preview /today with www.mockmob.in/today and decides. Ask owner before changing global git user.email (otherwise every future push to main is BLOCKED). Delete preview/1216-today after the decision. To ship PR #1 on Hobby: re-commit under the owner's real email (GitHub merge buttons keep Saksham as author).",
+  "blockers": [],
+  "evidence": [
+    "Vercel list_deployments branch preview/1216-today: READY",
+    "git config user.email = placeholder",
+    "/preview/arena fixture page 404s in production builds (NODE_ENV guard)"
+  ],
+  "touched_files": [
+    "remote branch preview/1216-today (created)",
+    "remote branch preview/1216-today-clean (created then deleted)"
+  ],
+  "verification": "Build READY confirmed via Vercel API; Today page content on the preview not viewed (needs Vercel login and a student sign-in; sign-in on a preview domain not tested).",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
