@@ -5,7 +5,7 @@ Who works on MockMob, and who has the final say on what. Agents read this at the
 | Person | Role | Final say on |
 |---|---|---|
 | Atishay | Founder (owner) | Product, design, copy, what ships to students, priorities, budgets, paid AI runs, content generation |
-| CTO (name added at install) | CTO | Architecture, code, reviews, deploys, database, security, the agent workflow |
+| Saksham | CTO | Architecture, code, reviews, deploys, database, security, the agent workflow |
 
 ## How disagreements are settled
 

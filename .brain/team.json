@@ -12,6 +12,12 @@
         "students",
         "priorities"
       ]
+    },
+    {
+      "id": "saksham",
+      "name": "Saksham",
+      "role": "cto",
+      "email": "jainsaksham505@gmail.com"
     }
   ]
 }
