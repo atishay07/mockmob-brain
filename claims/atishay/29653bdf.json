@@ -4,7 +4,7 @@
   "session": "29653bdf-0157-425b-9e1d-ebdf4eda3862",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-16T20:17:34.537042+00:00",
-  "last_active": "2026-12-16T21:40:00.277324+00:00",
+  "last_active": "2026-12-16T21:51:22.609165+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
@@ -33,6 +33,7 @@
     "tmp/factory-ui-real/actions-decide.mjs",
     "tmp/factory-ui-real/patch-demo.cjs",
     "data/tests/factory_panel.test.mjs",
-    "tmp/factory-ui-real/demo-smoke.mjs"
+    "tmp/factory-ui-real/demo-smoke.mjs",
+    "src/components/admin/factory/QuestionsScreen.jsx"
   ]
 }
