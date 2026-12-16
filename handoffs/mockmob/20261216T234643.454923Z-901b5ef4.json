@@ -1,0 +1,22 @@
+{
+  "id": "20261216T234643.454923Z-901b5ef4",
+  "observed_at": "2026-12-16T23:46:43.454923+00:00",
+  "agent": "claude-fable-5-2 (owner's agent, account 2)",
+  "task": "Cloud question factory: forecast planner tested, format-only refusals being fixed; LIVE SITE STILL DOWN (Vercel account block)",
+  "status": "blocked",
+  "done": "Back-test done (docs/factory/forecast-backtest.md). Forecast-led planner built, committed locally 5e498d56b (not pushed), 291 factory tests pass. First real run on the local factory (29343efe, USD 4.70): 10 of 12 passed, 10 of 10 audited clean, 2 refused for format only. Found in production data: 30 of 116 refusals were format only; a career-account helper is fixing that and adding code-chosen key positions (uncommitted work in wt-1216-factory until read). Heartbeat-when-idle migration saved, not applied (8b6732971).",
+  "next": "Read the helper's result, run its tests, commit, run one more local test (local cap has about USD 9 left). Lower production's balance figure by the local spend (USD 4.70 so far) with remote.mjs settings. When the owner has unblocked Vercel: confirm 200, deploy main (push factory/1216-cloud to main), apply the idle-heartbeat migration after a dry run, switch qf-tick on, then a forecast-planned run in production. Final short report to the owner on the whole flow against the old pipeline.",
+  "blockers": [
+    "Vercel account blocked for passing fair-use limits since 4:17 am IST 17 Dec: every URL answers 402. Only the owner can lift it (plan or billing). qf-tick is switched off."
+  ],
+  "evidence": [
+    "tmp/factory-local/forecast1.log and local run 29343efe; tmp/factory-prod/format-refusals.json; mockmob-brain docs NOW.md and STATUS.md top entries"
+  ],
+  "touched_files": [
+    "wt-1216-factory commits 8b6732971, 5e498d56b (local only); mockmob-brain docs/NOW.md"
+  ],
+  "verification": "291 factory tests pass in the working tree; eslint clean; site answered 402 at 5:08 am IST",
+  "cost_and_pending_requests": "Local run USD 4.70 on the factory key (local ledger: 50.60 of 60 cap). Production ledger unchanged since the benchmark: about USD 108 this month.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
