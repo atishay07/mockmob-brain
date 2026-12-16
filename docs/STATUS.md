@@ -3388,3 +3388,10 @@ two v1 units back to `published` (no deletes are needed; v2 rows are ignored by 
 - Verified on production: grants now postgres and service_role only; `/rest/v1/questions` with the anon key answers 401 `permission denied for table questions`; with the service role 200; www.mockmob.in `/`, `/pricing`, `/api/stats` 200.
 - Still open from the review: PERSISTENT_LIMITS_ENABLED (rate limits per instance), `/api/questions/feed` sends keys to signed-out callers (owner decision), revoke default grants on other RLS-only tables (defence in depth), the low items in the review.
 
+
+## 17 Dec 2026 — Native app navigation and setup review, local only
+
+- Codex worktree study-navigation, branch codex/study-navigation off ui/1117-final (3c873193e, app 1.0.24+22). Local edits for review. No version bump, merge, signed build, Play upload or web change.
+- Hold Start to search 14 destinations offline, or use the magnifier in Quick start. Hold a tab for shortcuts. Horizontal swipes switch adjacent tab roots. Setup has a step menu and return prompts based on actual answers. Settings detail pages keep Back visible.
+- Verified 844 Flutter tests including the app router and pointer paths, day and night renders, 320 dp at 2x text with a simulated keyboard, and reduced motion. Dart analysis clean for lib and changed tests. Privacy switch test warned about its intentionally noninteractive glyph, and the parent row handled the tap. Review frames and scope in flutter_app/docs/study-navigation/DESIGN_DECISIONS.md.
+- Still to verify on Android hardware with real gestures, keyboard, TalkBack and authenticated data. No large Android build or emulator while C: is below the storage floor.
