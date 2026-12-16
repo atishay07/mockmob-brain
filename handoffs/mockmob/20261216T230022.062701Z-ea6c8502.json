@@ -1,0 +1,22 @@
+{
+  "id": "20261216T230022.062701Z-ea6c8502",
+  "observed_at": "2026-12-16T23:00:22.062701+00:00",
+  "agent": "claude-fable-5-2 (owner's agent, account 2)",
+  "task": "LIVE SITE DOWN since 4:17 am IST 17 Dec: Vercel blocked the account for passing fair-use limits",
+  "status": "blocked",
+  "done": "Found at 4:28 am IST: every URL of www.mockmob.in answers 402; Vercel refuses new deployments (resource_creation_blocked: 'Your Team exceeded our fair use limits and has been blocked'). Live code was 05b0b4cc5; main is 82da0127b, not built. Switched the factory heartbeat job qf-tick OFF in production (pg_cron active=false) as the first suspect: one function call a minute since 1:50 am, a tick may work up to 240 s. Benchmark v1 verdict recorded (classic stays default, SPEC section 12).",
+  "next": "Owner: open Vercel dashboard Usage to see which limit, then upgrade to Pro or wait for the block to lift. After the account is unblocked: confirm the site answers 200, redeploy main 82da0127b, turn qf-tick back on (select cron.alter_job(jobid, active := true) from cron.job where jobname = 'qf-tick'), and cut the heartbeat's function time (skip the call when no run is open; end a tick early when it only waits on a batch). Then the planner on the back-test's findings.",
+  "blockers": [
+    "Vercel account block: only the owner can lift it (plan or billing). The agent did not work around it."
+  ],
+  "evidence": [
+    "curl of / and /admin/factory and the tick route: 402; net._http_response: 202 until 22:46 UTC, 402 from 22:47 UTC; Vercel create_deployment 402 resource_creation_blocked; mockmob-brain docs STATUS.md and NOW.md top entries"
+  ],
+  "touched_files": [
+    "production: cron.job qf-tick active=false; mockmob-brain docs/STATUS.md, docs/NOW.md"
+  ],
+  "verification": "cron.job shows qf-tick active=false; site still 402 at 4:35 am IST",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}

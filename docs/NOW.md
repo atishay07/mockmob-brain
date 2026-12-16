@@ -2,6 +2,10 @@
 
 **Before any UI work, read `UI-AUDIT-LOG.md` (this folder): what has already been looked at, what holds, what was fixed, what is open, and how to capture screens fast. Add your own findings to it. (Owner, 12 Nov 2026.)**
 
+## 17 Dec 2026, 4:17 am IST: THE LIVE SITE IS DOWN (Vercel blocked the account for passing its fair-use limits). Needs the owner
+
+Owner's agent (Claude Fable 5.2, account 2). Every URL of www.mockmob.in answers 402 since 4:17 am IST; new deployments are refused (`resource_creation_blocked`). The last code served was 05b0b4cc5; main is 82da0127b and has not been built. The factory's heartbeat job `qf-tick` is switched OFF in production (pg_cron, `active = false`) until the owner has seen the Vercel Usage page: it is the only server workload added today and the first suspect. Turn it back on with `select cron.alter_job(jobid, active := true) from cron.job where jobname = 'qf-tick'` once the account is unblocked and the plan question is settled. Details: STATUS.md, top entry.
+
 ## 17 Dec 2026, about 2:45 am IST: LIVE = main ee0bd83e9. The cloud question factory is LIVE at /admin/factory (owner: "Go live yes"); rollback = a125a47eb (dpl_DJBSzwGZbMNU4Ybdo5XWgATbMqBe)
 
 Owner's agent (Claude Fable 5.2 / Opus 5.5, account 2). Full record of the production changes: STATUS.md, 17 Dec entry. How it was done and how to run it: docs/factory/DEPLOY.md in the code repo.
@@ -22,7 +26,7 @@ Owner's agent (Claude Fable 5.2 / Opus 5.5, account 2). Full record of the produ
   - He accepts an outside critique's main point: "We are spending heavily on making models agree with each other, and agreement doesn't necessarily establish correctness". Two helpers are building the answer: a hard benchmark of about 240 real questions each altered to plant one provable defect (saksham 1 account, `data/factory/gold-extra/benchmark-v1/`), and a second, gate-based pipeline of four calls chosen per run with `spec.pipeline: 'gates'` (career account). Nothing switches until the gate pipeline beats the current one on the benchmark.
   - Models: Opus less dominant; audit on Opus medium and the real-or-ours test on Sonnet medium (set in `qf_control.profile`). He wants short replies: results, the solution, one question.
   - Blind comparison, checker stage (same checks, shown blind): old bank 2 of 30 passed with 3 key faults; agent-written waves 17 of 30; factory 25 of 30; planted defects 0 of 10 passed. Checker test on the seats without Fable: 15 of 15 planted defects refused. Audit stage of the comparison still running.
-- **About 10:30 am IST, LIVE = main 82da0127b.** The redesigned panel went live in 05b0b4cc5 (dashboard, Questions page, no human step). 78 factory questions are live for students (source `mockmob-factory-1`), 1 held.
+- **About 4:30 am IST, main = 82da0127b.** The redesigned panel went live in 05b0b4cc5 (dashboard, Questions page, no human step). 78 factory questions are live for students (source `mockmob-factory-1`), 1 held.
   - **Benchmark v1 verdict: the classic pipeline stays the default.** Same 310 cases: classic let 2 of 220 planted defects through, gates 9 of 220; both refused 23 of 90 sound questions; gates took 2.8 calls a case against 10.7 and cost a third less. Gates is perfect on correctness (0 of 150 missed) and soft on style and level. The pass marks were tested against the stored verdicts and stay. SPEC section 12.
   - No human gate is left in the loop: a cost win is promoted by the loop like any other (82da0127b). `DEFAULT_PROFILE` in code has no Fable seat.
   - Running: the prediction back-test (career-account helper, files under `data/factory/forecast/` and `scripts/factory/forecast/` in wt-1216-factory, uncommitted until read): forecasts built from the 2024 paper and NCERT, scored against the real 2026 paper, then a 2027 forecast the planner can read. The loop's own trial of playbook 4 (9b8a4dd8) is at its audit step.
