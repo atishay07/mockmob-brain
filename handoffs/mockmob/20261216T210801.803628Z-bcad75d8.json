@@ -1,0 +1,18 @@
+{
+  "id": "20261216T210801.803628Z-bcad75d8",
+  "observed_at": "2026-12-16T21:08:01.803628+00:00",
+  "agent": "Claude factory comparison sub-agent",
+  "task": "Question factory: a fair comparison run (calibrate with spec.audit, blind cases, metrics.comparison, seats for one run, loader) and the owner's proposals plus a cost road in trial decisions, in worktree wt-1216-factory",
+  "status": "complete",
+  "done": "Uncommitted in C:/Users/atish/Desktop/mockmob copy/wt-1216-factory (branch factory/1216-cloud). Part 1: a calibrate run with spec.audit audits every decided case after the checkers, reports only (verdict.audit, verdict.lineup), shows every case blind, and writes metrics.comparison by group; spec.seats changes seats for one run; scripts/factory/comparison.mjs draws seeded samples (h2h-old, h2h-authored, h2h-factory, planted defects) and writes the run spec. Part 2: improve action propose (owner's lesson or seat goes straight to a trial); a cost road in trialDecision and checkerTrialDecision (spent at most 85 percent and not worse; needs_owner, never promoted by the loop). Also fixed: an audit result and a line-up result landing in one step no longer overwrite each other on the item. SPEC updated.",
+  "next": "Parent agent reviews, commits and owns any production run: comparison.mjs with --dry-run first, then remote.mjs run <spec file>. Nothing was run against production, no model was called. Another agent was editing tick.mjs, prompts.mjs and the panel in the same worktree at the same time.",
+  "blockers": [],
+  "evidence": [
+    "scripts/factory/comparison.mjs; data/tests/factory_comparison.test.mjs; src/lib/factory/engine.mjs, rsi.mjs, prompts.mjs; src/lib/server/factory/api.mjs, tick.mjs; docs/factory/SPEC.md"
+  ],
+  "touched_files": [],
+  "verification": "node --test data/tests/factory_*.test.mjs: 224 tests, 223 pass, 1 fail (the panel's demo route test, not this work). eslint on scripts/factory, src/lib/factory, src/lib/server/factory and the factory tests: clean. Loader tested on PGlite only. C: 75 GB free, under the 200 GB floor; this work wrote only source files.",
+  "cost_and_pending_requests": "No paid call.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
