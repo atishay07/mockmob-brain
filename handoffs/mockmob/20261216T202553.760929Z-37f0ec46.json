@@ -1,0 +1,23 @@
+{
+  "id": "20261216T202553.760929Z-37f0ec46",
+  "observed_at": "2026-12-16T20:25:53.760929+00:00",
+  "agent": "Codex factory import sub-agent",
+  "task": "Insert-only question factory history importer and local PGlite rehearsal in wt-1216-factory",
+  "status": "complete",
+  "done": "Created only scripts/factory/import-local.mjs and data/tests/factory_import.test.mjs, uncommitted. Guarded CLI and importFactory preflight all tables, topologically order runs, skip existing keys, compare complete ledger and month history, batch by row and byte size, and verify stored rows, counts and spend. Rehearsed on db-import into fresh local import-target then removed only that target. Concurrent panel, balance and server edits left untouched.",
+  "next": "Parent agent reviews and owns any production run. Run one importer at a time with factory idle: ledger lacks a unique event key, multi-request writes are not transactional, partial ledger stops for reconciliation.",
+  "blockers": [],
+  "evidence": [
+    "node --test data/tests/factory_import.test.mjs: 8/8 passed, 20.895s",
+    "npx eslint scripts/factory/import-local.mjs data/tests/factory_import.test.mjs --max-warnings=0: exit 0",
+    "node --input-type=module via stdin: migrated fresh PGlite target with factory_pg_client; dry 0.676s no changes, import 7.565s, replay 1.428s zero writes. Independently compared ordered SQL JSON rows excluding generated ledger IDs and seeded version 1. 11 runs, 3 playbooks (2 new), 240 items, 2295 calls, 0 batches, 162 findings, 6288 ledger rows (source max ID 6312), 1 month. December 2026 runs, ledger settlements and month all 45898340 micro, held 0. Test-Path import-target false."
+  ],
+  "touched_files": [
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\scripts\\factory\\import-local.mjs",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1216-factory\\data\\tests\\factory_import.test.mjs"
+  ],
+  "verification": "PGlite only; missing args and mismatched URL refused locally. No remote client run or production verification. C: about 78 GB free, below floor.",
+  "cost_and_pending_requests": "No paid calls or requests pending for this task.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
