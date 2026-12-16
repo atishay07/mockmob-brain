@@ -4,7 +4,7 @@
   "session": "29653bdf-0157-425b-9e1d-ebdf4eda3862",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-16T20:17:34.537042+00:00",
-  "last_active": "2026-12-16T20:37:28.843075+00:00",
+  "last_active": "2026-12-16T20:48:30.637155+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
@@ -16,6 +16,12 @@
     "src/components/admin/factory/FactoryFrame.jsx",
     "tmp/factory-ui-real/walk.mjs",
     "tmp/factory-ui-real/shots.mjs",
-    "src/components/admin/factory/factoryWords.mjs"
+    "src/components/admin/factory/factoryWords.mjs",
+    "src/components/admin/factory/stemLayout.mjs",
+    "src/components/admin/factory/ChangeView.jsx",
+    "src/components/admin/factory/ImproveScreen.jsx",
+    "src/components/admin/factory/RunScreen.jsx",
+    "src/components/admin/factory/ItemScreen.jsx",
+    "src/components/admin/factory/factory.css"
   ]
 }
