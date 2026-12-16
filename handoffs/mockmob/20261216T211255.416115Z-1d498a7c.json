@@ -1,0 +1,20 @@
+{
+  "id": "20261216T211255.416115Z-1d498a7c",
+  "observed_at": "2026-12-16T21:12:55.417620+00:00",
+  "agent": "claude-code Fable 5.2 (account 2, thread fe638972)",
+  "task": "Cloud question factory, live since 17 Dec 2026: no-Fable seats, the referee's own score, batch runs and the blind comparison in production; panel redesign with a helper",
+  "status": "active",
+  "done": "LIVE main a123bd6f2 (code f5f754e79). Owner decisions 17 Dec about 3 am IST: (1) no Fable in the pipeline, pace with Opus effort levels: live seats changed in qf_control.profile (solvers Opus/Sonnet/Haiku, reviewers Opus+Sonnet, referee and analyst Opus xhigh); (2) the referee's own score may replace a reviewer's when the referee dismissed every objection of that reviewer: built (decide.mjs refereeScore and standIns, six graded parts, pass marks unchanged, prompt carries the owner's 13 Oct definition of a top question), commit 03b21e514. Batch mode works in production; fault found and fixed (08029c38c): a limit full of holds now waits while calls are out. Committed the career-account helper's work (f5f754e79): calibrate with spec.audit (blind comparison, metrics.comparison by group), spec.seats, scripts/factory/comparison.mjs, improve action propose, cost road in the trial rule (cheaper and not worse wins, waits for the owner). SPEC section 10 and DEPLOY.md written. 90 comparison cases written to production qf_gold (origin h2h-, split null).",
+  "next": "1) Comparison run b818bff3 is PAUSED on purpose until deploy dpl_7BP8q2aXaHtYVkE7EkEF6sa5cT8c (f5f754e79) is READY: then resume it with scripts/factory/remote.mjs run-action b818bff3-d4d2-4f29-a452-9d4d0afe8f67 '{\"action\":\"resume\"}'. Its auditor seat is Sonnet xhigh; the owner was asked whether Fable may judge this one test and had not answered. 2) Watch runs: generate 9f791837 (36), trial b39c8fcd of playbook 2 under improve 9631cb56, checker test 2499266e on the no-Fable seats; report results (cost per passed question on the new seats, the trial decision, planted defects caught). 3) Support-account helper (thread Factory panel: real data check) is redesigning the panel as a control dashboard on the owner's feedback; when it reports, review, run tests, commit its files by path with the owner git identity, push. 4) Change DEFAULT_PROFILE in models.mjs to the no-Fable seats and fix the tests that name Fable. 5) Final report to the owner: the whole flow, old vs new from the comparison, cost. 6) Housekeeping: delete tmp/factory-local/db-panel when the panel helper is done; C: 75 GB free (floor 200).",
+  "blockers": [],
+  "evidence": [
+    "remote.mjs status at about 3:40 am IST: generate 8 passed, 2 refused, 26 in progress at USD 2.93; trial 21 passed, 8 refused, 19 in progress at USD 3.89; checker test 10 passed, 5 refused, 30 in progress; balance 435.00 left of 453.79"
+  ],
+  "touched_files": [
+    "wt-1216-factory src/lib/factory/{decide,schemas,prompts,engine,rsi}.mjs, src/lib/server/factory/{api,tick}.mjs, scripts/factory/comparison.mjs, data/tests/factory_{referee_score,cap_wait,comparison,core,tick,routes}.test.mjs, docs/factory/SPEC.md; mockmob-brain/docs/NOW.md"
+  ],
+  "verification": "node --test data/tests/factory_*.test.mjs on a clean copy of the commit: 224 tests, 223 pass, 0 fail; eslint clean on factory folders; Vercel deploys READY through 08029c38c, f5f754e79 building",
+  "cost_and_pending_requests": "Anthropic API: USD 8.64 spent in production since the balance reading of 453.79; caps on open runs 40+25+40+40",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
