@@ -4,12 +4,27 @@
   "session": "01a28073-9f9d-7b53-92f6-eaa1f7f61551",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-16T20:03:26.667283+00:00",
-  "last_active": "2026-12-16T20:08:07.871723+00:00",
+  "last_active": "2026-12-16T20:19:16.579798+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
   "task": "",
   "touched": [
-    "flutter_app/docs/study-navigation/DESIGN_DECISIONS.md"
+    "flutter_app/docs/study-navigation/DESIGN_DECISIONS.md",
+    "flutter_app/lib/core/router/app_shell.dart",
+    "flutter_app/lib/core/router/quick_start.dart",
+    "flutter_app/lib/core/router/tab_swipe.dart",
+    "flutter_app/lib/features/onboarding/screens/onboarding_flow.dart",
+    "flutter_app/test/unit/onboarding/welcome_test.dart",
+    "flutter_app/lib/core/widgets/page_header.dart",
+    "flutter_app/lib/features/you/widgets/you_page.dart",
+    "flutter_app/test/capture/navigation_frames_test.dart",
+    "flutter_app/test/unit/core_ui/study_navigation_test.dart",
+    "flutter_app/test/unit/core_ui/quick_start_sheet_test.dart",
+    "flutter_app/lib/core/widgets/art/mm_art.dart",
+    "flutter_app/lib/core/router/study_index.dart",
+    "flutter_app/lib/core/widgets/bar/mm_bar.dart",
+    "flutter_app/lib/features/onboarding/screens/welcome_view.dart",
+    "flutter_app/lib/features/onboarding/widgets/sheet_map.dart"
   ]
 }
