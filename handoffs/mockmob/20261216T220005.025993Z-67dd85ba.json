@@ -1,0 +1,35 @@
+{
+  "id": "20261216T220005.025993Z-67dd85ba",
+  "observed_at": "2026-12-16T22:00:05.025993+00:00",
+  "agent": "claude-code Opus 5.5 (account 2), continuing Codex study-navigation",
+  "task": "Continue native app UX on Today, Practice, the mock and results; decide slide-over menu and options bar",
+  "status": "complete",
+  "done": "Codex stopped cleanly at its usage limit (capture run passed 10/10, checkpoint 20261216T203315 saved, nothing running). Continued in the same worktree C:/Users/atish/.codex/worktrees/study-navigation/mockmob copy, branch codex/study-navigation, uncommitted. Added: MmBackSwipe (Android predictive back the page follows; shrink, shift, rounded corners; guarded PopScope pages and fade/runner pages excluded; hidden tabs and covered pages do not answer). Full result bar shows the figure once it scrolls away. Practice door switch quick-return (an always-pinned first version covered rows that links scroll to and failed 14 tests). Answer sheet legend in two columns from three keys. Decided and documented: no slide-over menu, no new options bar, no swipe between questions in timed mocks, Today unchanged. Golden dirs runner/practice/result/core/today/you/onboarding added to the sparse checkout; 204 goldens re-recorded for intended changes (20 core + 148 onboarding/You from Codex's first pass, 36 result from this pass).",
+  "next": "Owner reviews frames and decisions in flutter_app/docs/study-navigation/DESIGN_DECISIONS.md (second section). Then on a physical Android 14+ phone with gesture navigation: back swipe on pushed pages, Practice doors on a long Papers list, result bar while scrolling, TalkBack. Commit only when the owner says so. Separate fix needed for 71 goldens that already fail at base 3c873193e (stale or clock-dependent) and for the motion guard's existing violations in daily, ask, badge and streak files.",
+  "blockers": [
+    "C: 74 GB free, under the 200 GB floor: no Android build or emulator until space is freed."
+  ],
+  "evidence": [
+    "flutter test test/unit/core_ui/screen_pass_test.dart: 9 passed",
+    "golden suites runner, practice, result, core, today, you, onboarding: 1201 passed, 71 failed; the 71 fail identically on a clean checkout of 3c873193e",
+    "flutter test test/unit test/capture: 9161 passed, 5 failed (3 missing files outside the sparse checkout: shared/scene-anchors.json and the Mobi rig and choreography JSON; 2 motion_guard on untouched files)",
+    "dart analyze lib and changed tests: no issues; git diff --check clean"
+  ],
+  "touched_files": [
+    "flutter_app/lib/core/router/transitions.dart",
+    "flutter_app/lib/features/practice/practice_screen.dart",
+    "flutter_app/lib/features/result/full/full_result_screen.dart",
+    "flutter_app/lib/features/result/widgets/result_head.dart",
+    "flutter_app/lib/features/result/copy.dart",
+    "flutter_app/lib/features/runner/widgets/palette_sheet.dart",
+    "flutter_app/test/unit/core_ui/screen_pass_test.dart",
+    "flutter_app/test/capture/study_screens_test.dart",
+    "flutter_app/docs/study-navigation/DESIGN_DECISIONS.md and frames/",
+    "flutter_app/test/golden/{core,result,onboarding,you}/goldens (204 PNGs)",
+    "mockmob-brain/docs/STATUS.md"
+  ],
+  "verification": "Widget tests with fixtures, golden comparisons and local renders in both themes. Not on a phone, no TalkBack, no release build.",
+  "cost_and_pending_requests": "No paid calls or pending paid requests.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
