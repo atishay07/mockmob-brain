@@ -1,0 +1,25 @@
+{
+  "id": "20261216T203315.467327Z-6e1d49a4",
+  "observed_at": "2026-12-16T20:33:15.468332+00:00",
+  "agent": "Codex study-navigation",
+  "task": "Continue native app UX on Today, Practice, test runner and results. Decide gesture and menu fit. Preserve working tree and prepare immediate successor handoff.",
+  "status": "active",
+  "done": "Owner now requests a deeper actual screen pass and explicit handoff before usage expires. Prior navigation and setup work remains uncommitted in C:\\Users\\atish\\.codex\\worktrees\\study-navigation\\mockmob copy, branch codex/study-navigation. Open this exact existing worktree, not the old main web checkout. No new implementation yet in this follow-up.",
+  "next": "Audit and render native Today, Practice, runner and results. Use UI standards and cook loop. Evaluate slide-over and contextual options rather than stacking menus. See flutter_app/docs/study-navigation/ for initial notes and images.",
+  "blockers": [
+    "C: 77.4 GB free, hold space-heavy work. Usage warning at 86%."
+  ],
+  "evidence": [
+    "Prior full checkpoint 20261216T202852.466798Z-a4134c3e",
+    "Existing git status rechecked, base 3c873193e"
+  ],
+  "touched_files": [
+    "flutter_app/docs/study-navigation/DESIGN_DECISIONS.md",
+    "flutter_app/lib/core/router",
+    "flutter_app/lib/features/onboarding"
+  ],
+  "verification": "844 Flutter tests passed for prior UI work, analysis clean. Native app only. No release or physical phone. Rebuildable outputs cleaned.",
+  "cost_and_pending_requests": "No paid calls or pending paid requests.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
