@@ -601,3 +601,5 @@ Traps:
 - The motion guard's two tests fail on this base too (daily, Ask Mobi, badge and streak files).
 
 Not looked at: a real phone, the emulator, TalkBack, frame rate with a glass sheet scaling under another, golden folders other than `core` and `learn2/stage`.
+
+**18 Dec 2026, about 1:15 am IST, a trap worth an hour:** a webpack dev server (next dev --webpack) left running through two hours of edits had grown to 17 GB of committed memory. With five more agents working, the PC reached 0.3 GB of commit left (bash could not fork: exit code 0xC000012D) and C: lost 11 GB to the page file. Stopping that one server gave back 20 GB of commit and the disk space. Restart a dev server about once an hour of heavy editing, and check memory (Get-CimInstance Win32_OperatingSystem: FreeVirtualMemory) before starting a wave of lanes that each run one.
