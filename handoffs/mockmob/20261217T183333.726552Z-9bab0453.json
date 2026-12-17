@@ -1,0 +1,20 @@
+{
+  "id": "20261217T183333.726552Z-9bab0453",
+  "observed_at": "2026-12-17T18:33:33.726552+00:00",
+  "agent": "Claude Fable 5.2 (app lane sub-agent of thread 37b6c02e)",
+  "task": "App lane of the 17 Dec combined UI pass: glass and motion refinements in the Flutter app",
+  "status": "complete",
+  "done": "Branch app/1217-glass (from 54caeb9c3, version 1.0.25+23), head 46a3388cd, in worktree t3-dc8d1cc2-ad3aa5df99355703; not pushed, not merged, no build. Five refinements, one commit each: Find in MockMob on the app's own glass sheet (title 22 sp); the Start sheet steps back to 96% under a second sheet; surfaces built on InkWell (dead under a finger because the theme disables ripples) moved to MmPressable or the new MmIconKey; the Start sheet's handle answers a pull; Learn's graded options draw their cross and check as pen strokes. Left alone because the app already does them: the bar's sprung lens, the press spring, the result digit roll, rows flying into their repair, the glass shader.",
+  "next": "Orchestrator: look at tmp/1217-app sheets 1 to 5 and REPORT.md, then decide on merging app/1217-glass into the app line. Before any release: a phone check of the stacked sheets (frame rate while a glass sheet scales under another) and TalkBack on the converted rows and keys. Release builds wait for disk space (C: 78 GB free against the 200 GB floor).",
+  "blockers": [],
+  "evidence": [
+    "tmp/1217-app/REPORT.md; tmp/1217-app/1..5 jpg sheets and before/ after/ frames; flutter_app/test/unit/core_ui/glass_pass_test.dart; flutter_app/test/capture/glass_pass_test.dart; mockmob-brain docs/UI-AUDIT-LOG.md last entry"
+  ],
+  "touched_files": [
+    "flutter_app/lib/core/router/study_index.dart, quick_start.dart; lib/core/widgets/mm_sheet.dart, icon_key.dart, pressable.dart, bar/morph_sheet_route.dart; lib/core/motion/draw.dart; lib/features/learn2/stage/question_view.dart; onboarding sheet_map, result_head, reel_entries, access_field, mob_parts; six learn2/stage reference images"
+  ],
+  "verification": "dart analyze lib clean. Passed: core_ui, core_widgets, a11y, account_access, paper_reel, motion (634; the 2 failures are the motion guard's, on daily, Ask Mobi, badge and streak files this branch does not touch), Learn stage unit and golden (244), core golden (238), 9 new checks. Not checked: a real phone, the emulator, a release build, TalkBack, other golden folders.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}

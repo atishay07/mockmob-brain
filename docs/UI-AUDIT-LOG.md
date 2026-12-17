@@ -583,3 +583,21 @@ Traps found:
 
 Not looked at: a real phone, an iPhone, Safari, Firefox, tablet widths for the film device, frame pacing with the lens on (needs hardware), any signed-in page (not changed).
 
+## 17 Dec 2026, late evening IST: app glass and motion pass (branch `app/1217-glass`, head 46a3388cd, from 54caeb9c3; not merged, no build)
+
+Looked at with local renders only (fixture data, real fonts, 360 by 740 at 2x, Night and Day): `flutter test test/capture/glass_pass_test.dart` writes frames to `tmp/1217-app/` in the checkout (`--dart-define=SHOTS=before` for the other set). No emulator, no phone.
+
+Holds, do not re-examine (it already does what the 17 Dec candidates asked): the bar's lens (two critically damped edge springs, stretch, icon fill; `mm_bar.dart`), the one press spring (`MmPressable`, 353 uses), the result's digit roll and marking ceremony (`MonumentalNumber`, `finish_reveal.dart`), review rows flying into their repair (`MmFlight`), the glass shader and its tiers (`mm_glass.frag`, `bar_glass.dart`).
+
+Found and changed:
+- **The theme switches Material's ripple and highlight off** (`theme.dart`: `NoSplash`, transparent highlight), so anything built on a bare `InkWell` shows nothing under a finger. Nine such surfaces now use `MmPressable` or the new `MmIconKey`; a test fails on any new `InkWell` outside `runner/nta`.
+- **Find in MockMob** (`study_index.dart`, new on 17 Dec) was a stock sheet; it is now on `MmSheetRoute` and `MmSheetGlass` through `showMmSheetFrame`. Being 16 dp narrower, its title went from 24 to 22 sp to keep "Practice shortcuts" on one line at 360 dp.
+- The Start sheet steps back to 96% under a second sheet (`MorphSheetRoute.recedeScale`), and its handle widens under a pull (`MorphSheetHandle`).
+- Learn's graded options draw their cross and check as pen strokes (`StagePenMark`); six `learn2/stage` reference images re-recorded (108 to 260 pixels, the mark's antialiasing).
+
+Traps:
+- `flutter.bat` on Windows breaks a `--name` regular expression containing `|`; use two runs with `--plain-name`.
+- A sheet's route value under a finger is linear, so anything that follows `secondaryAnimation` should add no curve of its own, or it lags the drag.
+- The motion guard's two tests fail on this base too (daily, Ask Mobi, badge and streak files).
+
+Not looked at: a real phone, the emulator, TalkBack, frame rate with a glass sheet scaling under another, golden folders other than `core` and `learn2/stage`.
