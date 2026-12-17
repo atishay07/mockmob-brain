@@ -1,3 +1,14 @@
+## 18 Dec 2026, about 1:35 am IST — factory: book text loaded for Financial Markets and Computerized Accounting System; one question held; main a74bc9ebe pushed (dpl_9zmdyqRjXbKrtPiQAVYD7LX8M7jj, building at 1:35 am)
+
+- Production database changes (standing grant of 14 Oct; each dry-run first):
+  - about 1:20 am: 218 rows added to `qf_sources` with `scripts/factory/seed.mjs --only=sources` (dry run: 218 new, 0 changed, 6,415 unchanged). They are the book text of two commerce chapters that had none: Computerized Accounting System (NCERT's Computerised Accounting System book, files leca101 to leca104, 175 passages) and Financial Markets (chapter 10 of the 2021 edition of Business Studies Part 2, file lebs2fm21, 43 passages: the current book has no such chapter and the CUET syllabus keeps it; fetched from the web archive's copy of ncert.nic.in, address and hash in `scripts/factory/lib/extra-sources.json`). Undo: `supabase/undo/20261218000000_question_factory_extra_sources.undo.sql`.
+  - about 1:28 am: factory question 967e7d29 (business studies, Financial Markets) held with the panel's own withdraw action: `questions` row to status pending / disputed / pending_review, `qf_items.state` to withdrawn. It had no NTA score entry. Reason: its key counts the statement "Only listed securities are traded in secondary market" as true and the chapter does not say it. Undo: set the `questions` row back to live / verified / active and the item's state to published.
+- The other 3 published Financial Markets questions were read against the loaded chapter by the owner's agent and stand.
+- Deploy: main a74bc9ebe (the extra chapter files in the source builder; a chapter of several files read in book order). Clean copy 328 pass, 1 skipped. Rollback: 189ad8f86 (dpl_5hDan9qLPAKcBW28GMzpmcBhNYqq).
+- The loop tried playbook 6 by itself after run 008e10d6 (trial a2938401, USD 7.20): not better, dropped. Five changes tried, none kept; trials have cost USD 37.65 in all. Asked the owner whether to limit it to one try a day.
+- Owner asked whether the pipeline is a proper 10 out of 10. Answer given: ready to use for commerce; 8 of 10; what keeps it from 10 is the two chapters without book text (fixed in this entry), a self-improvement loop that has kept nothing, no run above 60 questions, and correctness judged by models and the agent's reading, not yet by students.
+- Balance figure USD 336.71 at 1:20 am; all-time spend USD 140.60.
+
 ## 18 Dec 2026, about 12:10 am IST — factory: the two option styles measured; chapters that share an NCERT chapter now get its text; LIVE = main 189ad8f86 (dpl_5hDan9qLPAKcBW28GMzpmcBhNYqq)
 
 - Deploy: main 189ad8f86 pushed at about 12:09 am IST under "Go live yes" (main only). Clean copy: 328 pass, 1 skipped. Rollback: dfbc9bb3f (dpl_8M63WiNdzxYuff72AeGNChtyQXG3). DEPLOY STATE: dpl_5hDan9qLPAKcBW28GMzpmcBhNYqq READY, checked at about 12:20 am IST; www.mockmob.in answered 200.
