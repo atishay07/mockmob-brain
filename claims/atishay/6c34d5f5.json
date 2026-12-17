@@ -4,7 +4,7 @@
   "session": "6c34d5f5-63fd-43d6-b721-99b30a8d3ff8",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-17T20:08:54.590531+00:00",
-  "last_active": "2026-12-17T22:46:24.110465+00:00",
+  "last_active": "2026-12-17T22:59:52.620522+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
@@ -31,6 +31,10 @@
     "tmp/1218b/msg-d.txt",
     "tmp/1218b/probe2.mjs",
     "tmp/1218b/probe3.mjs",
-    "tmp/1218b/probe5.mjs"
+    "tmp/1218b/probe5.mjs",
+    "tmp/1218b/msg-e.txt",
+    "tmp/1218b/probe6.mjs",
+    "tmp/1218b/prev.mjs",
+    "tmp/1218b/probe7.mjs"
   ]
 }
