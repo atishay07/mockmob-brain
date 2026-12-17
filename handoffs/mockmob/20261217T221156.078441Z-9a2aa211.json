@@ -1,0 +1,22 @@
+{
+  "id": "20261217T221156.078441Z-9a2aa211",
+  "observed_at": "2026-12-17T22:11:56.079442+00:00",
+  "agent": "claude-opus-5-5 (owner's agent, account 3 'saksham 1', factory thread)",
+  "task": "Overnight finish of the question factory (owner, 18 Dec ~3 am: pipeline, panel, operating it; verdict by morning)",
+  "status": "active",
+  "done": "300-question run d8a03016 done 3:25 am: 262/294 passed and published, 262/262 audited clean, USD 38.04, judge picked ours 56/100. Loop's first commerce test running: improve 325cc331 -> trial b58ee8c7 (playbook 7, wrong options from the key's own family; 12 each commerce subject from the forecast). Owner chose loop once a day: built and live in main c00518077 (SPEC 19) with bank-by-subject numbers for the panel. docs/factory/OPERATE.md written (uncommitted). Decision logged in AI OS decisions/log.md.",
+  "next": "1) Review and commit the panel work of the career-account helper (Fable 5.2, uncommitted in wt-1216-factory: src/components/admin/factory/**, demoFixtures, panel tests), with OPERATE.md; clean-copy test; push main only. 2) Read the two Codex GPT-6.3 Astra checks (tmp/factory-prod/check-d8a03016/codex-report.md and doubts-report.md); flag+withdraw confirmed-wrong questions with tmp/factory-prod/flag-withdraw.mjs (dry run first; it writes an undo backup). 3) When trial b58ee8c7 decides, start the coverage run: remote.mjs run tmp/factory-prod/run-coverage-600.json (600 from the forecast, cap USD 120, estimate 54-93). 4) Final verdict for the owner with numbers; update STATUS/NOW.",
+  "blockers": [
+    "none"
+  ],
+  "evidence": [
+    "STATUS.md top entry 3:45 am; commits 03887fa97, c00518077 (live 3:41 am); tmp/factory-prod/run-readout.mjs output for d8a03016"
+  ],
+  "touched_files": [
+    "wt-1216-factory: src/lib/factory/{engine,rsi,prompts}.mjs, src/lib/server/factory/{api,store,memoryStore,tick}.mjs, data/tests/{factory_forecast,factory_routes}.test.mjs, docs/factory/{SPEC,OPERATE}.md; tmp/factory-prod/*.mjs helpers; mockmob-brain docs STATUS.md, NOW.md; AI OS decisions/log.md"
+  ],
+  "verification": "335/335 factory tests; clean copies of 03887fa97 (332 pass, 1 skipped) and c00518077 (334 pass, 1 skipped); eslint clean; www.mockmob.in serves c00518077",
+  "cost_and_pending_requests": "Tonight: run d8a03016 USD 38.04; trial b58ee8c7 running (estimate USD 9.5-16.5); balance figure USD 298.46 at 3:30 am. Planned: coverage run cap USD 120.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
