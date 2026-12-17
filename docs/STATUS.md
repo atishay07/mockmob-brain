@@ -3431,3 +3431,9 @@ two v1 units back to `published` (no deletes are needed; v2 rows are ignored by 
 - Golden images: the worktree's sparse checkout had left them out, so the first pass never ran them. Golden folders are now checked out here. 204 images were re-recorded for intended changes (20 core and 148 onboarding and You from the first pass, 36 result from this one). 71 fail the same way at base 3c873193e, stale or tied to the real clock, and were left alone.
 - Verified: 9 new widget checks pass. Golden suites: 1,201 pass, and the only failures are the base's 71. Full unit suite: 9,161 pass, 5 fail (3 need files outside the sparse checkout, 2 are motion-guard checks on files this branch does not touch). dart analyze is clean. Not run on a phone, no TalkBack pass, no build.
 - C: has 74 GB free, under the 200 GB floor. No build or emulator was run.
+
+## 17 Dec 2026 (evening) — App version 23 (1.0.25+23) committed and built (Claude)
+
+- Owner: "commit whatever you have done and send me the final file" for Play review. Branch codex/study-navigation (Codex worktree study-navigation): 26d0a7ab1 the study screens work (Codex's navigation pass and the second pass), 839c53ec4 version 1.0.25+23, 54caeb9c3 notes. Not pushed, not merged into ui/1117-final. No app work landed on any branch after version 22, so 23 = 22 plus this pass.
+- Built with `bash tool/build_release_aab.sh --sell` (signing inputs copied in, then removed). C:/Users/atish/Desktop/MockMob-build-23: mockmob-1.0.25+23-sells.aab (SHA-256 93f32834...6907b7), symbols-and-mapping, README.txt, OWNER-STEPS.md (release notes, no Data safety change). Signer = upload key 62:AC:58:08...EC:47; 16 KB check 10 libraries, none failing.
+- Not done: no arm64 APK this time; the build was not installed on the emulator or a phone; no TalkBack pass. flutter_app/build deleted after copying. C: 76 GB free, under the 200 GB floor (other activity on the machine; nothing more safe to delete found).
