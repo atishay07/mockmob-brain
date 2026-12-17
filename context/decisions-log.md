@@ -128,3 +128,9 @@ Owner (23 Nov 2026, about 3:45 pm IST), after a cleanup took C: from 8.9 GB to 3
 - Supersedes the 50 GB floor (21 Oct 2026, memory disk-hygiene).
 - Full rule: the "Disk space" block in C:\Users\atish\.claude\CLAUDE.md and C:\Users\atish\.codex\AGENTS.md (identical); one line in this folder's AGENTS.md and CLAUDE.md.
 - Same session's finding: since 10 Oct the logged free space never went above 115 GB (18 Oct). The "over 450 GB free" figure of 18 Oct was an agent's estimate that counted the sparse Google Play Games image (512 GB reported, about 9 GB real) and cloud-only OneDrive files. Source: handoffs/mockmob/20261123T095923.175406Z-a4ecf07f.md and the 17-18 Oct transcript of session 604ced81.
+
+## 2026-12-18 | Question factory: the self-improvement loop tests at most one change a day; finish the factory overnight (owner)
+Owner (18 Dec 2026, about 3 am IST), after the loop's test was explained (one proposed change written on 72 questions under both the current and the changed instructions, kept only if it measurably does better, about USD 10 to 15 a test): "Okay keep it to once a day only." Then: "We have spent way too much time on this ... No one is actually telling me that the product is finally ready. I want you to focus towards 100% completion" (the pipeline, the UI dashboard, operating it properly and clearly), and, going to sleep, that agents may work 5 to 8 hours overnight across the accounts toward a finished system by the morning.
+- Built as: a cycle starts after a run only if none started in the last 24 hours, a cycle started by hand counting too (SPEC section 19 in the code repo's docs/factory/SPEC.md).
+- Same night: every loop test before 18 Dec had run on mathematics, political science and sociology chapters, never commerce; fixed in main 03887fa97 (SPEC section 18).
+- Source: this thread's transcript (T3 thread 9f3cd27a), STATUS.md of 18 Dec in the team brain.

@@ -214,3 +214,6 @@ The owner's own words from prompts that set a standing rule. Newer decisions can
 
 - id: 51585f967b | 2026-11-22 | claude | mockmob
   > There should be no loss of things which we are doing in this switch, so make sure everything is proper and detail the handoff and the prompt which I will give to the next session.
+
+- id: a78f2c7c37 | 2026-12-18 | claude | mockmob
+  > I hope you can just replicate this for the entire site everywhere, wherever you feel the improvement is needed.
