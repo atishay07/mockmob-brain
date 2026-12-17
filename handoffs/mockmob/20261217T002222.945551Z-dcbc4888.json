@@ -1,0 +1,22 @@
+{
+  "id": "20261217T002222.945551Z-dcbc4888",
+  "observed_at": "2026-12-17T00:22:22.945551+00:00",
+  "agent": "claude-fable-5-2 (owner's agent, account 2)",
+  "task": "Cloud question factory: forecast planner and format fixes built and tested locally; LIVE SITE STILL DOWN (Vercel account block)",
+  "status": "blocked",
+  "done": "Committed on branch factory/1216-cloud, not pushed: 8b6732971 heartbeat only when a run is open (migration saved, not applied); 5e498d56b planning from a forecast of the 2027 paper; 3783644e6 format-only refusals (27 of 30 stored cases now pass the code checks); 46f0c27d8 local runner. 312 factory tests pass. Two real local runs with the new planner: economics 10 of 12 passed and 10 of 10 audited clean; accountancy, after the format fixes, 12 of 12 passed and 12 of 12 audited clean. Production balance figure set to USD 379.74 (local spend USD 11.66 today).",
+  "next": "When the owner has unblocked Vercel: confirm the site answers 200; push factory/1216-cloud to main (clean-copy tests first) and confirm the build; dry-run and apply migration 20261217110000 (idle heartbeat); switch qf-tick on (cron.alter_job active true); start a forecast-planned run in production and compare its yield and audit with the earlier runs; then give the owner the final short report of the whole flow against the old pipeline. Open quality point: the real-or-ours judge still picks out the factory's questions (10 of 12, 9 of 10).",
+  "blockers": [
+    "Vercel account blocked for passing fair-use limits since 4:17 am IST 17 Dec: every URL answers 402 (still at 5:50 am). Only the owner can lift it. qf-tick is switched off."
+  ],
+  "evidence": [
+    "Local runs 29343efe and ef6b2491 (tmp/factory-local/forecast1.log, forecast2.log); data/tests/factory_format.test.mjs; docs/factory/SPEC.md sections 12 to 14; mockmob-brain docs STATUS.md and NOW.md top entries"
+  ],
+  "touched_files": [
+    "wt-1216-factory commits 8b6732971, 5e498d56b, 3783644e6, 46f0c27d8 (local only); production qf_control balance figure; mockmob-brain docs"
+  ],
+  "verification": "312 factory tests pass; NTA suites 173 pass, 34 skipped, 0 fail; eslint clean on changed files; no Next build was run (disk space, and the host is blocked)",
+  "cost_and_pending_requests": "Local factory today USD 11.66 on the factory key; production ledger about USD 108 this month; balance figure USD 379.74, 8.28 held",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
