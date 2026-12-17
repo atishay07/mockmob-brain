@@ -1,0 +1,20 @@
+{
+  "id": "20261217T225526.847773Z-fd220ffe",
+  "observed_at": "2026-12-17T22:55:26.848772+00:00",
+  "agent": "claude-fable-5-2 (design sub-agent, middle lane, T3 thread 37b6c02e)",
+  "task": "Home page card pass, 18 Dec 2026, second brief: middle lane (statement, Mistake Lab heading, CUET 2026 check, Daily Five and Sunday Mock)",
+  "status": "complete",
+  "done": "Branch design/1218b-middle, five commits on origin/design/1217-glass, last f63ff7943; not pushed, not merged. CUET 2026: the two bank figures are one switch on one sheet with a tally of the paper's counted questions (tallyOf), controls on the page, the paper and the question pair as sheets; 66 px shorter on a phone. Daily Five: ticket with five stubs carrying the device's record; Sunday Mock on paper with the brand's papers object and its three facts ruled; 101 px taller on a phone. Statement: the claim gets a tally of 20 sheets, 19 lit (noteTally); the four subjects left open on the page. Mistake Lab heading left as it stands. Owner's correction of 18 Dec about 3:20 am (no dark surface, open layouts over boxes) applied: chosen bank tag and radio volt, chosen stream key a lit raised key, Example mark volt. Reserved heights set for #cuet-2026 and #daily-and-sunday.",
+  "next": "Orchestrator: look at the three before/after sheets at thumbnail size, then cherry-pick or merge the five commits onto design/1217-glass (the lane adds src/app/r22-middle.css, imported by Statement.jsx, CoverageExplorer.jsx and DailyHow.jsx, not by page.js). Judge on a real phone; check /home-b, which now loads the sheet through DailyHow.",
+  "blockers": [],
+  "evidence": [
+    "Sheets and REPORT.md in the checkout C:\\Users\\atish\\.t3\\worktrees\\mockmob copy\\t3-9fe30b0a-f7a838b81774b6a9\\tmp\\1218b\\out (coverage-before-after.jpg, daily-sunday-before-after.jpg, statement-before-after.jpg). Commits 7ecd83b0a, 036098475, edee76124, f63ff7943."
+  ],
+  "touched_files": [
+    "src/app/r22-middle.css; src/components/landing/CoverageExplorer.jsx, coverageWords.mjs, coverage2026.test.mjs, Statement.jsx, statementSteps.mjs, statementTally.test.mjs; src/components/daily/DailyFiveRow.jsx, DailyHow.jsx, dailyStripCopy.test.mjs"
+  ],
+  "verification": "Looked at 390x844 Day and Night, 360x640, 768x1024, 1440x900, every state, real taps; held statement at 390x844, 360x800, 390x700, 412x915. Landing, glass, daily, css_split, home_cascade, home_next: 465 pass, 3 fail; test:app 1798 pass, 3 fail; all failures are main's own (L-024, bottom bar one row, factory.css sibling rule, L-02, privacy AI services). eslint clean. Not checked: a real phone, keyboard focus by eye, motion smoothness, college board switch on, Sunday Mock while open, /home-b. Dev server stopped, .next-dev deleted, node_modules junction unlinked. C: has 76 GB free, under the 200 GB floor.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
