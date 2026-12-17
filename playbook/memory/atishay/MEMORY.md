@@ -1,89 +1,17 @@
-- [Deploy security fixes immediately](security-fixes-deploy-immediately.md) — owner's standing OK (12 Oct 2026) to hotfix and deploy crucial MockMob security issues without asking
-- [Emulator RAM rule](emulator-ram-rule.md) — emulator is the main test device (13 Oct); max 2-3 GB assigned; manage RAM yourself; no hosted sign-in by agents
-- [Subagent model choice](subagent-model-choice.md) — 17 Nov: always pass effort; guide in AI OS context/agent-model-routing.md (Opus xhigh for money/review/loose work, Opus high builds, Fable high taste and 3D, Sonnet only mechanical)
-- [MockMob design direction](mockmob-design-direction.md) — 13 Oct: owner wants premium glass/motion UI like HIGH, Revolut, Fampay; no obvious disclaimers; no 5-question app onboarding; logo = round 4 B (Mobi as second o, "mo" icon), may switch to A
-- [Overnight autonomy and relay](overnight-autonomy-relay.md) — 14 Oct: relay ON, shift account in auto mode on limit, keep improving the app nonstop, never stop to ask
-- [Quality bar and stop rule](quality-bar-and-stop-rule.md) — 14 Oct: next-level motion beyond Duolingo; checkpoint findings often; stop cleanly with handover at ~95% context or usage
-- [Disk hygiene](disk-hygiene.md) — 23 Nov 3:45 pm: FLOOR IS NOW 200 GB FREE on C: (was 50); clean own leftovers, ask before personal/critical; run `df -h /c` at session start; 23 Nov cleanup facts and why "500 GB free in Oct" never existed
-- [Features over retesting](features-over-retesting.md) — 15-16 Oct: features and depth first; but every deploy passes tests plus a visual critique (390 and 1440, Night and Day) first; never quality for speed
-- [Web restructure rejected](web-restructure-rejected.md) — 15 Oct Gate A, 17 Oct result, 18 Oct R4 Today, 20 Nov /home-next (6/10 vs live 8/10) all called regressions: refine the live page in place, real product components only, never cut
-- [Platform focus](platform-focus-mobile-first.md) — 15 Oct: landing mobile-first; arena desktop-first but phone-ready; app mobile only; no sub-remarks; act as CTO polishing details; may deploy landing when satisfied
-- [CTO mode, standing goal](cto-mode-standing-goal.md) — 15 Oct PM: act autonomously as CTO; his 16:30 feedback is a goal until done (docs/brain/OWNER-VISION-2026-10-15-PM.md); build-test-refine nonstop
-- [Owner UX research brain](owner-ux-research-brain.md) — 16 Oct: his Premium UX/UI research for MockMob; design agents follow AGENT_RULES, cite evidence IDs, 12-part anti-slop test, 0/1/2 rubric, DESIGN_DECISIONS; research wins over older rules
-- [Device-truth testing](device-truth-testing.md) — 16 Oct: v5-era app issues survived to v10; app work is done only after an emulator walk with screenshots against the owner feedback ledger, never goldens alone
-- [Time and estimates format](time-and-estimates-format.md) — 16 Oct: relative times ("in the next 30 minutes"), 12-hour clock; size plans for parallel agents (5-6 h plan = 2 h)
-- [USP: unlimited mocks](usp-unlimited-mocks.md) — 16 Oct: headline differentiator = unlimited mocks from one central bank (rivals 10-30/subject); advertise everywhere, truthfully, not in the face
-- [Agent swarm resource hygiene](agent-swarm-resource-hygiene.md) — 16 Oct: swarms leaked Gradle/headless Chrome/dev servers (app crashed at 0.4 GB) and hit the 5h limit mid-work; reap leftovers, RAM rule in prompts, check usage before waves
-- [Higgsfield video plan](higgsfield-video-plan.md) — free trial to 25 Nov (USD 93.22 charge unless cancelled, remind 24 Nov); unlim REFUSED from Claude Code even with generate tools: generate only via the Cowork worker; GPT Image 2.6 max "medium", one picture a job
-- [Content only on ask](content-generation-only-on-ask.md) — 17 Oct: generate questions or content only when the owner asks in his current words; never auto-run waves or carry them from handoffs
-- [Owner feedback 17 Oct](owner-feedback-1017.md) — app nav count/alignment and Colleges, liquid glass taste, web Start menu, fine-tune scope, result screen clutter, Today; ledger F1-F18 in docs/brain/OWNER-FEEDBACK-2026-10-17.md; 3:30 am he called v12 "very bad": v12 dropped, v13 only
-- [Landing checklist gate](landing-checklist-gate.md) — 17 Oct: landing ships on his 45 L items + zero truth + zero high, tests lock fixes; the 88 score is advisory only
-- [Orchestrator thinks, agents do](orchestrator-thinks-agents-do.md) — 17 Oct night: main session owns design decisions and writes exact specs; agents implement; Sonnet by default, Opus only where doing needs taste
-- [Owner master ledger](owner-master-ledger.md) — 18 Oct: he's tired of repeating feedback; read docs/brain/NOW.md + OWNER-MASTER-LEDGER.md first, update both every session end; dictation verbatim + folded in
-- [Audience: teens new to CBT](audience-teens-new-to-cbt.md) — 19 Oct: 16-17-year-olds, many new to apps and CBT; fresh account must be complete; never hide features; check as a first-time student
-- [MockMob upload key](mockmob-upload-key.md) — 19 Oct: Play upload keystore, key.properties and RTDN token in C:\Users\atish\MockMob-keys; never commit or print
-- [Build and look loop](build-and-look-loop.md) — 20 Oct: agents capture visuals continuously while building, critique and improve in the same loop; walks never stall on sign-in
-- [Promo film bar](promo-film-bar.md) — 21 Oct: TixFox/Pocketsflow style, sound design is half; 22 Nov: launch film = no voice-over but full sound, a real storyline, fast and upbeat, glass and depth (a flat type-and-cards slice was "so basic"); references in refmedia/lk371
-- [Codex image gen, cheap](codex-image-gen-cheap.md) — 21 Oct: images via `codex exec` image_gen; use GPT-6-Luna high + lean CODEX_HOME (.codex-alt); 6.1-Sol default burned the limit
-- [Promo film: not childish](promo-film-not-childish.md) — 21 Oct 11 am: v2 felt like a kids' toy; voice, GM music and toy SFX are the cause; mature voice picked by his ear, minimal produced bed, few realistic SFX
-- [Fewer messages](fewer-messages-only-what-matters.md) — 21 Oct: "too many chats"; message only for something to see, a decision, an action for him, or a real risk
-- [Browserbase setup](browserbase-setup.md) — 21 Oct: `browse` CLI + key in MockMob-keys\browserbase.txt; web search/fetch/cloud browser for agents; free plan
-- [No SendMessage to workflow agents](no-sendmessage-to-workflow-agents.md) — 20 Oct: it resumes a duplicate in the same worktree; coordinate via a shared notes file
-- [Real renders, not sketches](real-renders-not-sketches.md) — 23 Oct: pasted-pixel 9:16 sketches read as "very broken"; preview with real short renders first, then scale out
-- [Owner's ear over metrics](owner-ear-over-metrics.md) — 23 Oct: his by-ear approval overrules measured check bands; never re-fix approved audio; warn before usage limits
-- [Workflow resume is a prefix cache](workflow-resume-prefix-cache.md) — 24 Oct: resumeFromRunId reruns everything after the first changed call; re-route via a fresh remaining-steps script; ~10 Opus agents = ~1 %/min of the 5-h window
-- [Subagents can be hijacked by handoffs](subagent-handoff-hijack.md) — 24 Oct: a Haiku render agent followed the injected 'next session' handoff instead of rendering; say SUBAGENT/ONLY task in every prompt, renders to Sonnet or yourself, verify outputs exist
-- [Workflow stop leaves orphans](workflow-stop-leaves-orphans.md) — 24 Oct: TaskStop doesn't end agents' background bakes/renders; one switched REEL_MUSIC; ps-check and re-grep config after every stop
-- [Prod writes blocked in auto mode](prod-writes-blocked-in-auto-mode.md) — 31 Oct, 22 Nov: classifier denies production writes in auto mode; ask him to reply "run it" in chat (his explicit ask lifts it); terminal commands handed to him failed
-- [Pull needs frozen](pull-needs-frozen.md) — 31 Oct: status='pending' alone leaves a verified+active question served; pulls also set exploration_state='frozen'
-- [Subagent wave pacing](subagent-wave-pacing.md) — 31 Oct, 1 Nov: 20-agent cap; ~1.2% of the 5-h window per NCERT PDF (Sonnet author+review); Opus screenshot critics are the costly part (a 73-agent look took ~50%)
-- [Live prototype over renders](live-prototype-over-renders.md) — 31 Oct night: he judges ideas only from a live prototype on his phone (LAN link); nav v2 screenshots were 'very weird', current nav stays
-- [Workflow agent stalls](workflow-agent-stalls.md) — 1 Nov: a packet agent can stop waiting on its own Monitor; check each worktree's commits and diff before trusting reports; pass args from source files
-- [Vercel font fetch flake](vercel-font-fetch-flake.md) — 2-3 Nov: Vercel builds with Turbopack (`next build`) and its Google-font loader fails intermittently; redeploy the failed id; self-host every face; gate with both bundlers
-- [Clock from git, not guesses](clock-from-git-not-guesses.md) — 2 Nov: STATUS/NOW times were 1-2 h off; read git commit time or get_usage maths before writing a time
-- [Worktree removal follows junctions](worktree-remove-follows-junctions.md) — 2 Nov: `git worktree remove --force` emptied the shared node_modules; rmdir the junction first
-- [Prototype links must show the change](prototype-links-must-show-the-change.md) — 3 Nov: his LAN look showed "same as before", no Learn; previews need decks=real&study=on; open each link at phone size first
-- [One session, no sub-sessions](single-session-no-subsessions.md) — 3 Nov: owner lost track of parallel sessions; one session only; parallel work via Workflow/Agent subagents, never start_session or forks
-- [Ship final, not prototypes](ship-final-not-prototypes.md) — 3 Nov 11:55 pm: no LAN links/APKs; self-review UI vs his feedback, deploy to www.mockmob.in, Play-ready AAB; commit everything for handover
-- [Vercel Hobby and Turbopack junction](vercel-hobby-and-turbopack-junction.md) — 4 Nov: Hobby = 100 deploys/day, 1 build; archive branches as tags; Turbopack panics on junctioned node_modules (build in wt-1101-content); owner commands need git -C
-- [Release build in its own worktree](release-build-own-worktree.md) — 4 Nov: a concurrent demo build broke the AAB build; build releases in a clean detached worktree, verify the signer, delete secrets, long-path removal
-- [Perf bench needs a quiet PC](perf-bench-quiet-machine.md) — 5 Nov: 4x-CPU benches show fake long frames while suites/builds run; never delete another agent's browser.lock
-- [Team shared brain](team-shared-brain-plan.md) — 6 Nov: built at C:\Users\atish\mockmob-brain (bridge mode here, CTO installs standalone); MockMob docs live in its docs/; GitHub repo creation was pending
-- [Preserve mtimes in AI OS folders](preserve-mtimes-when-copying-into-ai-os.md) — 6 Nov: a mass mtime change made continuum search re-index for 10+ min; copy with copy2/os.utime
-- [No useless background work](no-useless-background-work.md) — 7 Nov: AI OS pop-ups and CPU hogs angered him; jobs windowless, low priority, only when output is needed; hub briefs gated on views
-- [Conversion baseline and funnel switch](conversion-baseline-and-funnel-switch.md) — 10 Nov: no visitor data exists; aggregate funnel built but FUNNEL_ENABLED is his open switch; activation 48%/36%, paid 6.7%; every lift is a hypothesis
-- [Conversion means taste, not metrics](conversion-means-taste-not-metrics.md) — 10 Nov: "10x / 50%" is a hypothetical quality bar; he wants deep visible UI/UX taste refinement, no funnel analysis; deploy when satisfied
-- [Phone is the product](phone-is-the-product.md) — 10 Nov 5 am: he judges only on his phone (100% of conversions); may add/remove anything on the landing; normal swipe = one step, flick free; Round 11 spec in the brain
-- [Phone scroll is FLOW](phone-scroll-flow-model.md) — 10 Nov: touch screens flow (stage pins, native scroll, one landing per story, 0.6 hold); mouse keeps one step; knobs FLOW_SHARE and `land`; test with the bench's flow/landing/journey
-- [Create junctions with PowerShell](junction-create-with-powershell.md) — 10 Nov: mklink via Git Bash made a broken node_modules junction (C:\C:\...); use New-Item -ItemType Junction and test a file through it
-- [Weekly limit: keep working](weekly-limit-keep-working.md) — 10 Nov: never stop or shrink scope for the weekly usage figure; finish the work in hand
-- [Older-model rules not binding](older-model-rules-not-binding.md) — 10 Nov: work-style rules for earlier models (sub-agents, model choice, UI procedures) do not bind the newest model; taste evidence and safety facts still do
-- [UI audit log first](ui-audit-log-first.md) — 12 Nov: read and update mockmob-brain/docs/UI-AUDIT-LOG.md before any UI look; he wants visible change, not hours of looking
-- [Hero film: Fable only](hero-film-fable-only.md) — 12 Nov, 22-23 Nov: main session only; 23 Nov (LK431): keep the live film's first 15-20 s, rebuild the rest with the launch film's named pieces in the hero's own grammar; length, sound and new lines allowed; never a crop or the launch look; say back the plan first; v10 accepted and LIVE 23 Nov (LK432), site chapter bar max nine
-- [Resume sub-agents after a limit stop](resume-subagents-after-limit.md) — 10 Nov: agents cut off by the 5-h limit resume by agent id via SendMessage; 5 Fable agents burned a window in an hour; keep to 2-3
-- [Bash heredoc apostrophes](bash-heredoc-apostrophes.md) — 13 Nov: a heredoc body with apostrophes failed to parse; use Write/Edit for file content, script files for multi-step edits
-- [Guest Mobi budget](guest-mobi-budget.md) — 13 Nov: real AI for guests approved; aim Rs 0.5 a visitor, Rs 1 hard max; site-wide daily ceiling is my safeguard
-- [Visible change, build first](visible-change-build-first.md) — 13 Nov: timing-only polish read as "page looks the same"; passes must show on his phone; build first, review at the end against an 8/10 bar
-- [Build features before audits](build-features-before-audits.md) — 15 Nov: he wanted new things built, got audit and fixes; features in the first wave, decide small things myself, list every plan item in updates
-- [Bold, branded, not safe](bold-brand-not-safe.md) — 16 Nov: quiet Daily Five ticket rejected; big blocks in MockMob's own identity, more room, conversion first, state each feature's rhythm plainly
-- [Don't stop for handover](dont-stop-for-handover.md) — 16 Nov: stopping at 81% usage cost 7 idle hours; keep building until the list is finalized, handoff in passing
-- [Console flashes: DETACHED_PROCESS](console-flash-detached-process.md) — 16 Nov: flashing terminals came from background jobs started detached; use CREATE_NO_WINDOW; disk cleanup facts and what is his to delete
-- [Phone pass rules, 16 Nov](phone-pass-1116-rules.md) — 16 Nov evening: his verdict on the live landing on his phone; size and place by importance, nothing self-moving, no text walls, one left edge, back every claim; decide, don't ask
-- [Gate in wt-1116-next](gate-in-wt-1116-next.md) — 16 Nov: release gate runs in the worktree with real Next 16.3.8; lint 'rule not found' and Turbopack --use-system-ca traps; recapture the home element fixture
-- [No Fable when limited](no-fable-when-limited.md) — 17 Nov: Fable limit killed 3 lanes; owner: no Fable agents, use Opus or work in context; WIP-commit and stop the workflow before reset
-- [No subpar 3D, use image gen](no-subpar-3d-use-image-gen.md) — 18 Nov: hand-built 3D Mobi called "very bad" from working renders; use generated art; he watches working screenshots live
-- [Tangible doodle direction](tangible-doodle-direction.md) — 18 Nov: visible, characterful changes (pen circles and underlines on scroll, Duolingo-level streak and bars); brain notes at checkpoints under 5% of time
-- [Pre-gate checks](pre-gate-checks.md) — 18 Nov: run test:app and landing_checklist_1104 by hand before the gate; lanes only run their named suites (G26 slip, L-040 slip)
-- [Desktop separate and richer](desktop-separate-and-richer.md) — 19 Nov: desktop judged buggier than phone; walk 1440 with a real wheel; richer cursor/scroll/click motion on desktop
-- [Percent from a counted list](percent-from-a-counted-list.md) — 19 Nov: no round "85%"; count his items done and verified over total, show the list with the number
-- [Final redesign pass](final-redesign-pass.md) — 21 Nov 3:05 pm: the new home (real screens worked by a cursor, Lab plays itself) is LIVE on / after his "Switch it live"; refine it in place, critic round after big changes
-- [Demo pace and no boxes](demo-pace-and-no-boxes.md) — 22 Nov (LK366): loved the captioned stories and Ask Mobi; rejected outline boxes on real screens; 11 s Lab unreadable, about 7 s a scene; a section must say what the feature is
-- [Small passes, no sub-agents](small-passes-no-subagents.md) — 22 Nov (LK367): sub-agents slow small fix passes; do small UI tasks myself in one go, still gate before deploy
-- [Nested sessions and usage](nested-sessions-usage.md) — 22 Nov (LK368): nested sessions allowed for big overnight tasks; Fable sessions burn the 5-h limit in minutes, start them on Opus, shared checkout, plan written early; never for the hero film
-- [Paste-ready prompt inline](paste-ready-prompt-inline.md) — 22 Nov: when he asks for a prompt to paste, the full text goes in the chat itself, first, in one block; helpers must be self-running through files
-- [Launch film verdict, 22 Nov](launch-film-verdict-1122.md) — cuts 1 to 4 "AI slop": real video only (no stills moved like a slideshow), every picture accurate to CUET (no OMR) and artistic or undetectably real, a fresh script as text, fewer and softer effects
-- [CUET spoken as joined letters](cuet-spoken-as-letters.md) — 22 Oct, 22 Nov: C-U-E-T run together as one word (0.6 to 0.7 s), not "kyoo-et", not separated; natural read (steady model, no speed-up, no pause edits, picture follows the read); real logo asset only
-- [Image gen prompting and settings](image-gen-prompting-and-settings.md) — 23 Nov: "AI slop" people pictures were my prompts and settings; check the model list first, GPT Image 2.6 high, batches of 4, Seedance 2.5, look at every face
-- [Film people: Codex stills, Cowork clips](film-picture-workflow-codex-stills.md) — 23 Nov (LK420): stills from our own Codex image_gen, uploaded to Higgsfield from Code, Cowork makes only Seedance clips; blind judge picked ours 3/3
-- [Coverage old-bank figure](coverage-old-bank-figure.md) — 24 Nov: "Previously / Old bank" is truly 66% (third check found 3 of 220); he wants 69-70%; keys now per-subject with Old bank / New bank tags; never re-rule the number
-- [Council skill](council-skill.md) — 26 Nov: LLM council / roast room at ~/.claude/skills/council on subscriptions (GPT via Codex works; Gemini needs his "Login with Google"); convene before contested design calls; his own words beat the council
+# Memory Index
+
+- [MockMob owner audit + 2027 relaunch (Jul 2026)](mockmob-owner-audit-jul-2026.md) — audit artifact URL, what shipped, what's still manual, and which repo docs now hold authority
+- [How the owner decides design on MockMob](mockmob-redesign-aug-2026.md) — took the category standard over two rolled worlds; craft bar is Brilliant/Duolingo + Indian EdTech
+- [Pricing + PrepOS decisions (Oct 2026)](mockmob-pricing-and-prepos-decisions-oct-2026.md) — Rs 99/month Pro, gated PrepOS model replies, one icon language
+- [Owner round 2 preferences (Oct 2026)](mockmob-owner-round2-oct-2026.md) — autoplay demos, creator reach proof, Compass Pro, Combo Planner, testimonials held
+- [Round 4 Pip guide + verification lessons (Oct 2026)](mockmob-round4-oct-2026.md) — one travelling Pip; never transform Arena containers; localhost not 127.0.0.1
+- [Score Recovery + AI plan (Oct 2026)](mockmob-differentiator-decision-oct-2026.md) — owner names/budgets, AI live in prod DB, Anthropic key invalid, gate split, plan file
+- [Landing feedback + Preparoo reference (Oct 2026)](mockmob-landing-feedback-oct-2026.md) — keep placement literal, don't cut features, market all features
+- [Learn v2 release (Oct 2026)](mockmob-learn-v2-oct-2026.md) — learn→lock in→apply loop, release worktree, two-phase content import, sign-in limits for verification
+- [Question factory quality-v5 (Oct 2026)](mockmob-question-factory-quality-v4-oct-2026.md) — 58/100 eligible, 41 audit-ready, $0.019/eligible; 10k in $50 not met
+- [CUET-fit generator state (Oct 2026)](mockmob-cuet-fit-generator-oct-2026.md) — v7 pipeline unreleased, dual_blind failed fresh v3 release (8 Oct), Haiku 5.5 measured, legacy hash locked for cohort 010; inspection v4 (9 Oct)
+- [Delegation workflow](delegation-workflow-orchestrator.md) — Opus orchestrates; Sonnet heavy lifting; Haiku basic tasks
+- [V7.9 final pass (Oct 2026)](mockmob-v79-final-pass-oct-2026.md) — compact resolution replaced V7.8, longFetch 300 s fix, passage scope, rival conditions, fresh-benchmark recipe
+- [V716 qualification result (Oct 2026)](mockmob-v716-qualification-oct-2026.md) — frozen V716 failed fresh qualification (0 FA, valid 16/20); never edit frozen files mid-run; use --use-system-ca
+- [Card language verdict (Dec 2026)](mockmob-card-language-dec-2026.md) — owner on feature cards: refined widget-scale pieces, brand 3D objects, no black boxes, no bare figures; check a preview's HTML first
+- [Bash heredoc quirk](harness-bash-heredoc-quotes.md) — a heredoc holding ''' fails here; write the script with the Write tool

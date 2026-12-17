@@ -1,0 +1,21 @@
+---
+name: mockmob-card-language-dec-2026
+description: "Owner's 18 Dec 2026 verdict on feature cards and what \"refined, not rudimentary\" means to him on MockMob (no black boxes, brand 3D objects, widget-scale detail)"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: 6c34d5f5-63fd-43d6-b721-99b30a8d3ff8
+  modified: 2026-12-17T21:15:55.283Z
+---
+
+On 18 Dec 2026 the owner (Atishay) judged a first "tile pass" of the home page's hero feature cards, in chat (ledger LK442). His words:
+- "They are very rudimentary ... very basic, generic AI stuff ... It should be so refined that it should look real. By real I don't mean you just copy-paste the real UI screenshot." Apple's feature cards and the widget cards in the X posts he sent (Yash, ThinkUI) are his examples.
+- "38 is to 11: what even is that?" (a bare exam clock on the Unlimited mocks card).
+- "I don't know why you are putting things into a black box and what purpose they are specifically solving" (a dark board round the college logos; he wanted the earlier version back).
+- "Don't use ... generic AI slop animations and texture here and there, and SVG generation styles ... Every asset ... inside a card ... should look very distinctive, very clean, and very premium."
+- For DU Compass he wanted the version from "the other screen": the brand's 3D brass compass on a map (prototype A), not a drawn dial.
+- "I will leave you to it. I don't want to go on and keep checking everything." He rated the page 8/10 before that pass and 7/10 after.
+
+**Why:** the first pass drew chunky CSS stand-ins (a dashed dial, a fat progress strip, tilted paper slips) with three facts in 16 px bold, and put sections in dark tiles "for contrast". He reads that as AI slop and as a regression.
+
+**How to apply (my interpretation, built on 18 Dec in `r20-shelf.css` and not yet judged by him):** draw a card's piece at a real widget's scale (9 to 12 px type, one large numeral, hairlines, real controls' shapes) with every figure labelled and sourced; use the brand's own lamp-lit 3D renders as the hero assets instead of drawing substitutes; words top left, piece cropped by the tile's edge; dark only for what is Pro or for a small control surface, never as a box round content; no tilted sticker pieces. Before judging his layout complaints on a Vercel preview, check the preview's HTML: production-only env switches (Key cards, monthly plan) make a preview differ from the live page. Related: [[mockmob-redesign-aug-2026]], [[mockmob-landing-feedback-oct-2026]].

@@ -603,3 +603,30 @@ Traps:
 Not looked at: a real phone, the emulator, TalkBack, frame rate with a glass sheet scaling under another, golden folders other than `core` and `learn2/stage`.
 
 **18 Dec 2026, about 1:15 am IST, a trap worth an hour:** a webpack dev server (next dev --webpack) left running through two hours of edits had grown to 17 GB of committed memory. With five more agents working, the PC reached 0.3 GB of commit left (bash could not fork: exit code 0xC000012D) and C: lost 11 GB to the page file. Stopping that one server gave back 20 GB of commit and the disk space. Restart a dev server about once an hour of heavy editing, and check memory (Get-CimInstance Win32_OperatingSystem: FreeVirtualMemory) before starting a wave of lanes that each run one.
+
+## 18 Dec 2026, about 3:15 am IST: the hero's cards redrawn, colleges back on paper, "one place" dock (branch design/1217-glass, commits b3beeb184, 898db4f08, ec8f67cdb; NOT live)
+
+Looked at (local webpack dev server on 3591, headless Chrome 151, phone context with touch): the shelf at 320, 360, 390 (Day and Night), 768, 1024 (Night) and 1440 wide, and its five-tile case (Key cards off) at 390 and 1440; the college strip at 390 and 1440; "one place" at 390 (Day and Night), 360x640 and 768. Tools in `wt-1217-design/tmp/1218b/` (from that folder):
+
+| Need | Command |
+|---|---|
+| One element of the real page, after walking down to it | `node page.mjs <label> <WxH> <theme> <selector> [scale] [pad] [base]` (`FIVE=1` drops the Key cards tile, `HOVER=<selector>` hovers first) |
+| The shelf's arrival, reduced motion, hover on each tile, a real tap on each tile | `node motion.mjs` |
+| "One place" as it arrives and held; a real tap on each dock key with the thumb's rest | `node opshot.mjs <label> <WxH> <theme>`; `node optap.mjs <WxH>` |
+| A standalone prototype of the shelf (fast to iterate) | `shelf.html` + `shelf.css`, shot with `node shot.mjs` |
+
+| Thing | State | Notes |
+|---|---|---|
+| Hero shelf, six tiles | **Rebuilt** | 350x176 wide and 170x208 half tiles at 390; 663 and 324 by 244 at 1440. No sideways scroll at any width. A real tap on each tile lands where it did (Ask Mobi opens its sheet). A tile below the window on load waits (data-wait) and arrives once; reduced motion: none waits. |
+| College strip | **Back as on the live site** | Heading, two rows and the owners' line on paper. |
+| "One place", phones | **Rebuilt top** | Dock 370x52 (340 at 360), keys 132 + 5x44 (112 + 5x42 at 360, the chosen key without its object); thumb rests exactly on the chosen key after a tap on each of the six; the longest name (Benchmarks) fits inside its key. |
+| "One place", wide | Not changed | He called it "really good on the desktop". |
+
+Traps found:
+- **A size container's `cqw` is measured from its content box.** The tile had side padding, so every piece drew 10% small and the papers slid off the edge. The tile now carries no side padding; its words carry it.
+- **`:is()` takes the weight of its heaviest argument for every element it matches.** One `i[data-you]` in the arrival's list outranked every `animation-delay` written after it; the list now holds single classes only.
+- **Headless Chrome draws this page at a few frames a second**, so an arrival cannot be filmed on it: `requestAnimationFrame` fired three times in 2.5 s. Judge motion on a light copy of the markup (the section's server-rendered HTML with the real sheet).
+- **The Vercel preview lacks production's feature switches** (they are set for production only). A preview can show a different page from the live one: five hero tiles, "₹99 once". Check the preview's HTML before believing a layout question.
+- In this harness a Bash heredoc holding three single quotes in a row fails to parse: write the script with the file tool instead.
+
+Not looked at: a real phone, an iPhone, Safari, Firefox, frame pacing on hardware, the Vercel preview in a browser (its HTML was read: six tiles, the four pictures, no college board).
