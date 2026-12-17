@@ -1,0 +1,20 @@
+{
+  "id": "20261217T174038.937749Z-5b518df1",
+  "observed_at": "2026-12-17T17:40:38.938749+00:00",
+  "agent": "Claude Fable 5.2 (owner's agent, account 2)",
+  "task": "Question factory: read the first forecast run, correct the stem-length draw, build two option styles by mode",
+  "status": "active",
+  "done": "Read runs 93af2e92 (34 of 36 published, 34/34 audited clean, judge picked ours 25 of 34, USD 7.02) and 95d0bb3e (judge picked real questions 14 of 87). Answered the owner on progress, heartbeat and the reads-as-ours gap. Owner decided: mistake-built wrong options are for Smart practice (next plan: core product, advertised); NTA mode imitates the real papers' options. Deployed main 31224cb00 (stem-length draw: forecast demand words, real lengths at rank, ceiling not quota, verdict.form kept) and main dfbc9bb3f (option styles paper/mistake drawn per forecast pick, mistake-built not put forward for NTA mode, bank tag options_built, run metrics by_option_style; SPEC 16). Started production run 008e10d6 (60 questions, half each style, cap USD 30) at 11:10 pm IST 17 Dec.",
+  "next": "Read run 008e10d6: by_option_style (pass, audit, judge picks per style), stem lengths (verdict.form), refusals by style. Report to owner in short form. Then: serving by the options_built tag and Smart practice as a product are the owner's next plan (not asked as a build yet); panel shows nothing of the style, judge test or forecast coverage.",
+  "blockers": [],
+  "evidence": [
+    "docs/factory/SPEC.md sections 15 and 16 in wt-1216-factory; mockmob-brain docs/STATUS.md top entry and NOW.md top section; Vercel dpl_8M63WiNdzxYuff72AeGNChtyQXG3 READY"
+  ],
+  "touched_files": [
+    "wt-1216-factory: src/lib/factory/{form,engine,prompts,forecast,row,rsi,stemLengths}.mjs, src/lib/server/factory/api.mjs, src/components/admin/factory/factoryWords.mjs, scripts/factory/stem-lengths.mjs, data/tests/factory_{form,core,forecast}.test.mjs, docs/factory/SPEC.md"
+  ],
+  "verification": "factory suite 328 pass locally; clean copy of dfbc9bb3f 327 pass, 1 skipped (git-ignored sources); eslint clean on changed files; production draw checked: 29 paper, 31 mistake, economics single-answer lengths 4 to 34",
+  "cost_and_pending_requests": "production API spend today about USD 14 before run 008e10d6; balance figure USD 354.24 at 10:50 pm IST",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
