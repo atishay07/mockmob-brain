@@ -1,3 +1,10 @@
+## 17 Dec 2026, about 11:55 pm IST — redesign pass built on branch design/1217-glass (glass bars, lit cards, film device, gliding switches, footer mark); a preview only, nothing live
+
+- Branch `design/1217-glass` = main 31224cb00 + 34d1194d8 + 2e1a6c855, pushed; Vercel preview READY both times (so the Turbopack production build passes). No database, env or main change.
+- Checks run: lensMath 8 of 8; css_split (its one failure is main's own, factory.css `> * + *`); landing suites 394 of 420 pass with 2 fails, both failing on main too (L-024; bottomBar's `bar.on` pin); test:app 1796 pass, 3 fail, all three failing on untouched main (the factory.css rule, L-02 in mobi_copy_1020, privacy_facts_1115); test:dock 62 pass; test:home-next 24 of 24; eslint clean on changed files. Real presses at 390 Day, 360 Night and 1440 Day.
+- Gates still open before main: the owner's look on his phone; the full gate (`wt-1116-next/tmp/gate2.sh`: 24 suites, eslint, webpack and Turbopack builds); a frame-rate look on a real phone with the lens on; Safari and Firefox.
+- Found on main while testing, not caused by this work and not fixed: `src/components/admin/factory/factory.css` has `.fx-stem > * + *` (the rule the 19 Nov smoothness test forbids); `mobi_copy_1020` L-02 and `privacy_facts_1115` fail.
+
 ## 17 Dec 2026, about 11:10 pm IST — factory: first forecast run read, stem-length draw corrected, two option styles (NTA mode and Smart practice); LIVE = main dfbc9bb3f
 
 - Owner's decision (17 Dec, late evening): wrong options built from real student mistakes are good and are for Smart practice, which is to become a core product, a teaching method, advertised on the site and in the app with what it does (the next plan, not built yet). NTA mode is to be based on imitating the real papers' choices and options, as close to exam day as possible.

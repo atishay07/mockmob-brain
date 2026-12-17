@@ -547,3 +547,39 @@ Seen and hold: the phone bar already steps aside for the Compass, pricing and cl
 **26 Nov 2026, afternoon IST: what of the table above is LIVE.** The owner scrapped that pass (956278f04, never live). Only the two desktop jump rows went live, alone, in main fdc30d686 (data/tests/desktop_jump_1126.test.mjs); the sheet motion, the calendar card and the phone cuts are NOT on the site. Live before the push: Lab rail key 10 px, stream tab 26 px (tmp/1126-final/jump.mjs, jump-lab.mjs in wt-1110-convert).
 
 **11 Dec 2026, about 2 am IST: DU merit passage (branch web/1211-rules, not live).** Added: section 3 "DU merit for 2027: three papers, not four" on /cuet-2027 (uses the guide's own section style), one question in the questions block of all three pages, a link in the combination planner's closing line, and a second quiet line with its link on its own row under "How to read this" on the cutoff calculator (the 44 px link opened a gap inside the sentence when inline; fixed with `.du-change .lp-link` in du.css). Looked at: 375 wide Day and Night, 1440 Day and Night; no sideways scroll. Not looked at: a real phone, an iPhone.
+
+## 17 Dec 2026, about 11:55 pm IST: the material pass (branch design/1217-glass, commits 34d1194d8 and 2e1a6c855; NOT live)
+
+Looked at (local webpack dev server on port 3591, headless Chrome 151, device scale 2, phone context with touch): the live home page first (www, 390x844 Day 22 screens and 1440x900 Day 18 screens, contact sheets in `wt-1217-design/tmp/1217/shots/live390`, `live1440`), then every change as built at 390x844 Day and Night, 360x640 Night, 1440x900 Day. Tools kept in `wt-1217-design/tmp/1217/` (Git Bash, from that folder; `MSYS_NO_PATHCONV=1` when an argument starts with `/`):
+
+| Need | Command |
+|---|---|
+| The page at chosen scroll positions, settled, with a hit-test of the bar's and the dock's centre | `node at.mjs <label> "/?glass=lens" 390x844 light 0,700,3900 [base] [scale]` |
+| Real presses on the bar and the dock (menu opens and closes, keys navigate) | `node click.mjs 390x844 light` |
+| Every card-like box on the home page with how it is drawn | `node census.mjs 390x844 light` |
+| The film's chin at eight widths (last chapter against the sound key, sideways overflow) | `node filmfit.mjs` |
+| Each switch: dressed, a real press, where the thumb rests | `node seg.mjs 390x844 light`; `node themeseg.mjs` for the Day to Night change |
+| A standalone material lab (glass capsule, lens, lit card, sprung thumb) | `lab/glass.html`, shot with `node lab/shoot.mjs lab/glass.html lab/out/a 390x844 0,330` |
+
+| Thing | State | Notes |
+|---|---|---|
+| Site bar, phones | **Rebuilt** | Capsule 54 px tall, 8 px from the top, 10 px from the sides; glass from the first scrolled pixel (`data-stuck`). Menu key and Pricing pill are round glass keys, 44 px targets. The open menu is a raised sheet under the capsule; the reading line rests while it is open (it used to show at the sheet's foot). |
+| Site bar, wide windows | **Rebuilt** | Capsule 60 px, lined up so the wordmark keeps the sections' left edge (measured 1024 and 1440). A held story's name is a 36 px glass pill under its left end; `--lp-pos-top` is 78 px there. |
+| Phone dock, Lab bottom bar | **Rebuilt** | One capsule family; corners concentric (26 = 18 + 8). The Lab bar no longer runs four backdrop filters. |
+| Lens (refraction) | **New** | Chromium only, device check in `lensMath.mjs`. Headless Chrome draws it (seen: the volt key bends at the bar's rim). |
+| Hero film | **Restyled** | Dark device. 320 to 1440 wide: last chapter ends 4 px or more before the sound key, no sideways scroll. Below 380 px of film width the full-screen key stays on the picture with its paper face. |
+| Eleven outermost cards | **Restyled** | `--lit-2`. Inner cards keep their hairlines (never lit inside lit). |
+| Five switches | **New motion** | `.op-rows`, `.xs-switch`, `.lp-cq__streams`, two `.cl__seg`. Thumb lands within 0.3 px of the chosen key; re-reads its face on a theme change. |
+| Footer | **Added** | The name, 17.4vw, lower third off the foot; fits 360 to 1440. |
+| Everything else | Seen at 390 Night (eight positions), not changed | |
+
+Traps found:
+- **Two files in one folder differing only by case** bit again (`GlassLens.jsx` beside `glassLens.mjs`): the import got the module. Renamed to `lensMath.mjs`; the dev server needed `.next-dev` deleted.
+- **A capture taken while the dev server recompiles a sheet** can load a half-built script: the page then never wakes (no dock, the bar never turns to glass) and the only sign is one `SyntaxError` in the page errors. Run the capture again before believing it.
+- **Reading a control's colours right after a state change returns the eased, in-between value** (the thumbs read transparent after a theme change). Set `transition: none` on the element for the read.
+- **`scrollIntoView({block: 'center'})` on the exam screen's mode switch** leaves it under the site bar in a test (also on the live site): press it after `block: 'start'` or `'end'`.
+- The local price hook reads "₹99 once" (no monthly plan id locally); the Vercel preview reads "₹99 a month" (checked in its HTML).
+- In still pictures at phone size the glass bars are a small change; they read as glass when something passes under them and in Night. Do not offer stills of the bars alone as the result of this pass.
+
+Not looked at: a real phone, an iPhone, Safari, Firefox, tablet widths for the film device, frame pacing with the lens on (needs hardware), any signed-in page (not changed).
+

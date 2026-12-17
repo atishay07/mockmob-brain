@@ -1,0 +1,22 @@
+{
+  "id": "20261217T182415.223572Z-df978da6",
+  "observed_at": "2026-12-17T18:24:15.223572+00:00",
+  "agent": "claude-fable-5-2 (owner's agent, account 2)",
+  "task": "Redesign-level UI pass on the website and the app (owner, 17 Dec 2026: liquid glass, smooth motion, less AI slop, keep the brand)",
+  "status": "active",
+  "done": "Branch design/1217-glass in wt-1217-design, pushed: 34d1194d8 (glass bars with real refraction in Chromium, lit cards) and 2e1a6c855 (hero film as a dark device with glass keys, footer wordmark on every public page, five switches glide via SegGlide.jsx). Vercel preview READY: mockmob-git-design-1217-glass-atishay07s-projects.vercel.app (login needed; it reads Rs 99 a month). Owner was sent the link and before/after pictures mid-turn. Brain updated: docs/NOW.md top entry, UI-AUDIT-LOG.md new 17 Dec section (tools and traps), STATUS.md top entry. Memory updated: GPT 6.3 Astra is allowed for a specific ambitious UI design piece.",
+  "next": "Three helpers were running at 11:58 pm IST: (1) Astra, hero feature strip as a shelf, two standalone HTML directions in wt-1217-design/tmp/1217/astra/ (first run died with a provider Bad Request; retried with downscaled pictures): judge strip-a and strip-b from its out/ shots, port the better into HeroBeatStrip.jsx and a new sheet at the end of HOME_SHEETS (update css_split.test.mjs count and order pins), keep the six names and lines and the price hook word for word. (2) Claude lane in the SAME checkout moving tokens and bar rules to src/components/glass/glass.css and putting the glass bar on every public page (commits by path, no push): review its pictures in tmp/1217/shots/pub, re-check the home page is unchanged, then push. (3) Claude lane on the app: branch app/1217-glass from 54caeb9c3 in its own T3 worktree, report in its tmp/1217-app/REPORT.md: review before anything is offered to the owner. Then: sample card options and the volt key's light, signed-in site (the arena dock's density is decision D13: do not make it see-through without the owner), full gate (wt-1116-next/tmp/gate2.sh) and a rebase on main (dfbc9bb3f) before any merge; delete wt-1217-design/.next-dev and stop the dev server on port 3591 when the web work ends.",
+  "blockers": [
+    "Disk: C: 72 to 75 GB free against the 200 GB floor, nothing safe left to delete; the app lane makes no release build, so the owner cannot try the app changes on his phone until he frees space or says to build anyway."
+  ],
+  "evidence": [
+    "wt-1217-design/tmp/1217/shots/owner-phone.jpg and owner-desk.jpg; shots/g1..g7, n1, seg, click; mockmob-brain docs NOW.md, UI-AUDIT-LOG.md, STATUS.md"
+  ],
+  "touched_files": [
+    "src/app/r20-glass.css, src/components/glass/{GlassLens.jsx,lensMath.mjs,lensMath.test.mjs,SegGlide.jsx,seg-glide.css}, src/components/foot-mark.css, NavBar.jsx, MobileDock.jsx, MarketingFooter.jsx, landing/LandingDock.jsx, landing/SectionPosition.jsx, src/app/page.js, src/lib/homeCss.mjs, data/tests/css_split.test.mjs"
+  ],
+  "verification": "lensMath 8/8; landing suites and test:app fail only where untouched main fails (L-024, bottomBar bar.on pin, factory.css sibling rule, L-02, privacy facts); test:dock 62 pass; eslint clean; real presses 390 Day, 360 Night, 1440 Day; film chin measured 320 to 1440; two Vercel preview builds READY. Not checked: real phone, Safari, Firefox, frame rate with the lens on, full gate.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
