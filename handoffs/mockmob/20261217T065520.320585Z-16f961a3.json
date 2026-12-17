@@ -1,0 +1,22 @@
+{
+  "id": "20261217T065520.320585Z-16f961a3",
+  "observed_at": "2026-12-17T06:55:20.321585+00:00",
+  "agent": "claude-fable-5-2 (owner's agent, account 2, factory thread)",
+  "task": "Cloud question factory: site back after the Vercel block, everything deployed (main a53dc71aa), heartbeat on, first forecast-planned production run and a judge test in flight",
+  "status": "active",
+  "done": "Owner upgraded Vercel to Pro about 12:15 IST 17 Dec; www.mockmob.in answers 200. Deployed main 46f0c27d8 then a53dc71aa (dpl_AdJ4pGAewG5U4BWd8YVQ1h4nv2FZ, READY): forecast planner, format-only fixes, judge test, line-up that draws its real questions per question, stem length drawn from the real papers (SPEC 13 to 15). Migration question_factory_heartbeat_idle applied after a rolled-back dry run; qf-tick switched on; heartbeat ok. Frozen runs finished by themselves (playbook 4 did not beat 1, dropped by the loop). Balance figure set to USD 368.31. Local measurements: judge picks real questions 14 of 60 (chance); with drawn lengths 20 of 24 passed, 20 of 20 audited clean, single-answer median 18 words (32 before, 21 real), judge picked ours 14 of 20 (19 of 22 before, too few to call). Local commit 8b0c2b655 (remote.mjs checks paper-shaped runs against the forecast) is NOT pushed.",
+  "next": "Read production run 93af2e92 (36 forecast questions, batch, cap USD 25, auto-publishes what is audited clean) and 95d0bb3e (judge test, 87 real questions) when done: remote.mjs runs / status. Compare yield, audit and real-or-ours with earlier production runs (79 of 98 passed, 69 of 69 audited clean, picked 46 of 69). Then give the owner the short report of the whole flow against the old pipeline. Push 8b0c2b655 with the next change (push main only: a branch push builds a preview). Open quality point: wrong options that look built to a plan (the judge's remaining reason); not measured yet.",
+  "blockers": [
+    "none"
+  ],
+  "evidence": [
+    "mockmob-brain/docs/STATUS.md top entry (12:25 pm IST 17 Dec); wt-1216-factory/docs/factory/SPEC.md section 15; local runs ed2beaf6, 084bc261, 6ddadc21; Vercel billing API now readable (plan Pro): last day's usage about USD 0.15 at list prices beyond the plan fee"
+  ],
+  "touched_files": [
+    "wt-1216-factory (commits a53dc71aa, 8b0c2b655); production: cron job qf-tick (command and active), qf_control balance; mockmob-brain/docs/STATUS.md, NOW.md"
+  ],
+  "verification": "Clean-copy factory tests before each push: 321 pass, 1 skipped (git-ignored sources), 0 fail; eslint clean on changed files; both Vercel builds READY; site 200; heartbeat ok 29 s; NTA suites not rerun (their files untouched).",
+  "cost_and_pending_requests": "Local test ledger today after the 5:52 am correction: USD 10.72 (taken off the balance figure). Production: USD 0.71 to finish the frozen trial; two runs in flight capped at USD 25 and USD 3.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
