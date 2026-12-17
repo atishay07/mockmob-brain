@@ -1,0 +1,22 @@
+{
+  "id": "20261217T175610.212690Z-89294925",
+  "observed_at": "2026-12-17T17:56:10.212690+00:00",
+  "agent": "claude-fable-5-2 (owner's agent, account 2)",
+  "task": "Redesign-level UI pass on the website and the app (owner, 17 Dec 2026: liquid glass, smooth motion, less AI slop, keep the brand; his X posts researched)",
+  "status": "active",
+  "done": "Web worktree wt-1217-design, branch design/1217-glass (from origin/main 31224cb00), commit 34d1194d8 pushed; Vercel preview READY (needs Vercel login): mockmob-git-design-1217-glass-atishay07s-projects.vercel.app. Part 1 = the material layer on the home page only: site bar is a floating glass capsule (phone and desktop), phone dock and the Lab's bottom bar are the same capsule, desktop held-story name is a glass pill under the bar, real refraction through an SVG displacement map in Chromium on capable devices (src/components/glass/GlassLens.jsx, lensMath.mjs; ?glass=lens|blur|lite forces a level), 11 outermost cards drawn as lit paper (src/app/r20-glass.css, last in HOME_SHEETS). Research files from three helpers in the session scratchpad research/ (skills.md, libraries.md, glass-motion.md). NOT live.",
+  "next": "Part 1 alone is a subtle change in still pictures: do not present it as the result. Next visible pieces: hero feature strip as a bento of real mini product tiles (Astra prototype lane), the film player's controls as one glass capsule over the film, a large-type footer, segmented controls with a sprung thumb; then public pages and the signed-in site; app lane (Flutter, from codex/study-navigation 54caeb9c3): glass dock refinements, no release build while disk is under the floor. Before main: full gate (tmp/gate2.sh in wt-1116-next), owner's OK on his phone.",
+  "blockers": [
+    "C: has 72 GB free, 128 GB under the 200 GB floor; nothing safe left to delete. Light web work continues; app release builds wait for the owner."
+  ],
+  "evidence": [
+    "wt-1217-design/tmp/1217/shots/ba-phone.jpg, ba-desk.jpg (before and after), shots/g1..g4; click.mjs real-press results 390 Day, 360 Night, 1440 Day"
+  ],
+  "touched_files": [
+    "src/app/r20-glass.css, src/components/glass/*, NavBar.jsx, MobileDock.jsx, LandingDock.jsx, SectionPosition.jsx, src/lib/homeCss.mjs, data/tests/css_split.test.mjs"
+  ],
+  "verification": "lensMath 8/8; css_split passes except main's own factory.css sibling-rule failure; landing suites: only L-024 and bottomBar's bar.on pin fail, both fail on main; test:app 3 failures all main's own; eslint clean on changed files; Vercel preview build READY. Not checked: real phone, Safari, Firefox, frame rate on a cheap phone.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
