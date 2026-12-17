@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 6c34d5f5-63fd-43d6-b721-99b30a8d3ff8
-  modified: 2026-12-17T21:15:55.283Z
+  modified: 2026-12-17T21:28:52.695Z
 ---
 
 On 18 Dec 2026 the owner (Atishay) judged a first "tile pass" of the home page's hero feature cards, in chat (ledger LK442). His words:
@@ -18,4 +18,6 @@ On 18 Dec 2026 the owner (Atishay) judged a first "tile pass" of the home page's
 
 **Why:** the first pass drew chunky CSS stand-ins (a dashed dial, a fat progress strip, tilted paper slips) with three facts in 16 px bold, and put sections in dark tiles "for contrast". He reads that as AI slop and as a regression.
 
-**How to apply (my interpretation, built on 18 Dec in `r20-shelf.css` and not yet judged by him):** draw a card's piece at a real widget's scale (9 to 12 px type, one large numeral, hairlines, real controls' shapes) with every figure labelled and sourced; use the brand's own lamp-lit 3D renders as the hero assets instead of drawing substitutes; words top left, piece cropped by the tile's edge; dark only for what is Pro or for a small control surface, never as a box round content; no tilted sticker pieces. Before judging his layout complaints on a Vercel preview, check the preview's HTML: production-only env switches (Key cards, monthly plan) make a preview differ from the live page. Related: [[mockmob-redesign-aug-2026]], [[mockmob-landing-feedback-oct-2026]].
+**His verdict on the rebuild (18 Dec 2026, about 3 am, ledger LK443):** "This is exactly what we are looking for"; refinement still wanted "especially in the buttons, the input class"; then "replicate this for the entire site everywhere, wherever you feel the improvement is needed", website first, the app after ("most of the things are not needed in it, it's already really good").
+
+**How to apply (my interpretation, built on 18 Dec in `r20-shelf.css`, which he approved as the direction):** draw a card's piece at a real widget's scale (9 to 12 px type, one large numeral, hairlines, real controls' shapes) with every figure labelled and sourced; use the brand's own lamp-lit 3D renders as the hero assets instead of drawing substitutes; words top left, piece cropped by the tile's edge; dark only for what is Pro or for a small control surface, never as a box round content; no tilted sticker pieces. Before judging his layout complaints on a Vercel preview, check the preview's HTML: production-only env switches (Key cards, monthly plan) make a preview differ from the live page. Related: [[mockmob-redesign-aug-2026]], [[mockmob-landing-feedback-oct-2026]].
