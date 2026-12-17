@@ -1,0 +1,20 @@
+{
+  "id": "20261217T230104.188727Z-8a6e5d0c",
+  "observed_at": "2026-12-17T23:01:04.188727+00:00",
+  "agent": "claude-fable-5-2 (design sub-agent of the factory lead thread 9f3cd27a)",
+  "task": "Question factory panel /admin/factory: bank readiness card, option-style comparison on the run page, loop pace lines, how-to guide, whole-subject Start a run form, demo world",
+  "status": "complete",
+  "done": "Uncommitted in wt-1216-factory (branch factory/1216-cloud), for the lead agent to review and commit: OverviewScreen (What the bank holds card under the headline numbers; folded How to run the factory guide above Reference data), RunScreen (two ways of building wrong options side by side; loop pace line; whole-subject targets read as subjects, not blank chapters), ImproveScreen (pace line; Written in subjects on each trial), SettingsScreen (once-a-day in the loop hint), NewRunScreen (several forecast subjects in one run, written over the whole subject, no chapters; one subject by chapter still possible), factoryWords.mjs, factory.css, demoFixtures.mjs (bank, forecast, option styles, pace, an earlier no-change cycle, whole-subject runs accepted), factory_panel.test.mjs (18 tests).",
+  "next": "Lead agent: review and commit the panel files; decide whether docs/factory/OPERATE.md and the guide wording agree; check the real /admin/factory after deploy, since only the demo world was exercised.",
+  "blockers": [],
+  "evidence": [
+    "Screenshots and check results: C:/Users/atish/Desktop/mockmob copy/captures/factory-panel-2026-12-18 (81 files: report.json, interactions.json, newrun.json)"
+  ],
+  "touched_files": [
+    "src/components/admin/factory/{OverviewScreen,RunScreen,ImproveScreen,SettingsScreen,NewRunScreen}.jsx, factoryWords.mjs, factory.css; src/lib/server/factory/demoFixtures.mjs; data/tests/factory_panel.test.mjs"
+  ],
+  "verification": "node --test data/tests/factory_panel.test.mjs: 18 of 18 pass; eslint clean on the changed files; headless Chrome on the demo dev server at 390x844 and 1366x768, Day and Night: no sideways overflow on any page, real taps and mouse clicks open and close the guide and start a 300-question run over three subjects, reduced motion opens at once, worst-case numbers rewritten into the answers hold. Not exercised: the real database-backed panel, a real phone.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
