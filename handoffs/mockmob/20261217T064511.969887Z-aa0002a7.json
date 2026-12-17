@@ -1,0 +1,24 @@
+{
+  "id": "20261217T064511.969887Z-aa0002a7",
+  "observed_at": "2026-12-17T06:45:11.969887+00:00",
+  "agent": "claude-code Opus 5.5 (account 2)",
+  "task": "Commit the study screens pass and build the Play bundle for review (version 23)",
+  "status": "complete",
+  "done": "Built with tool/build_release_aab.sh --sell: C:/Users/atish/Desktop/MockMob-build-23/mockmob-1.0.25+23-sells.aab (SHA-256 93f32834...6907b7) + symbols-and-mapping + README.txt + OWNER-STEPS.md with release notes (401 chars). Signer upload key 62:AC:58:08...EC:47; 16 KB check passes. Signing inputs removed from the worktree; flutter_app/build deleted.",
+  "next": "If the branch is kept: push codex/study-navigation and fold it into the app release line; separately fix the 71 stale goldens and 2 motion-guard violations on untouched files.",
+  "blockers": [],
+  "evidence": [
+    "C:/Users/atish/Desktop/MockMob-build-23/README.txt",
+    "mockmob-brain docs/STATUS.md entry 17 Dec 2026 (evening)",
+    "OWNER-MASTER-LEDGER LK439"
+  ],
+  "touched_files": [
+    "flutter_app/pubspec.yaml",
+    "flutter_app/docs/study-navigation/DESIGN_DECISIONS.md",
+    "C:/Users/atish/Desktop/MockMob-build-23/"
+  ],
+  "verification": "keytool signer = upload key; check_16kb 10 libraries none failing; earlier: dart analyze clean, 9 new widget tests pass, goldens 1,201 pass (71 base failures). Not installed on emulator or phone; no APK built; no TalkBack.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
