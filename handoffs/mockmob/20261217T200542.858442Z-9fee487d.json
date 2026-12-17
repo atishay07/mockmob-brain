@@ -1,0 +1,20 @@
+{
+  "id": "20261217T200542.858442Z-9fee487d",
+  "observed_at": "2026-12-17T20:05:42.858442+00:00",
+  "agent": "claude-fable-5-2 (owner's agent, account 2)",
+  "task": "Redesign-level UI pass on the website and the app (owner LK440, LK441). STOPPED on the owner's word at about 2 am IST 18 Dec: this account's usage is nearly spent; a new account takes over and he will send his feedback there",
+  "status": "paused",
+  "done": "Branch design/1217-glass in wt-1217-design, head e4ed0423c, pushed, clean tree; Vercel preview mockmob-git-design-1217-glass-atishay07s-projects.vercel.app. On it: glass bar on every public page (lane commit 292d81b34), reading line as a track, story pill aligned at all widths (4e6577b31), hero feature shelf with real data (eda58187e), film back in its pale frame, upper home sections rebuilt (college board, five-question sample, one place: 4 cherry-picked commits from design/1218-upper). Owner was sent pictures of the shelf and the upper sections; no verdict on them yet. App lane finished: branch app/1217-glass 46a3388cd, checkout C:/Users/atish/.t3/worktrees/mockmob copy/t3-dc8d1cc2-ad3aa5df99355703, five small feel fixes, REPORT.md in its tmp/1217-app, not merged, no build.",
+  "next": "1. MIDDLE lane was CANCELLED mid-work (it ran on this account): branch design/1218-middle at b7d4e8e86 in C:/Users/atish/.t3/worktrees/mockmob copy/t3-d694a881-40b3ff7f018fb6ba; look at git log and git status there (uncommitted work may exist), its node_modules junction is still linked (unlink with cmd //c rmdir, never rm -rf); scope was CUET 2026 coverage, Daily Five and Sunday, statement, Lab heading. Restart it on another account with the same brief (session scratchpad LANE-BRIEF-1218.md, copied below in evidence) or finish by hand. 2. LOWER lane was left RUNNING on the career account: branch design/1218-lower (was at 09e02bafe) in C:/Users/atish/.t3/worktrees/mockmob copy/t3-54f24cc2-411ec776562d1c94, port 3594; its completion wakes the OLD thread, so the new session must read its tmp/1218/out/REPORT.md and sheets itself, then cherry-pick onto design/1217-glass, run landing + glass + css_split + home_next_1120 + test:app, push. 3. Take the owner's new feedback first; his bar: a change must read at thumbnail size. 4. Later: public pages' content and the signed-in site in the tile language (arena dock density is decision D13), full gate (wt-1116-next/tmp/gate2.sh) and a rebase on main before any merge. Dev servers on 3591 and 3593 were stopped; wt-1217-design/.next-dev can be deleted.",
+  "blockers": [
+    "Owner has not said whether to build an app APK while C: is under the 200 GB floor (about 75 GB free)."
+  ],
+  "evidence": [
+    "Common lane brief: C:/Users/atish/AppData/Local/Temp/claude/59f078c41ccdcd91/d3295653-6790-452b-b3dd-2897cfdc1367/scratchpad/LANE-BRIEF-1218.md (a reboot can clear it); research digests in the same scratchpad research/; pictures wt-1217-design/tmp/1217/shots/owner-*.jpg; brain docs NOW.md (18 Dec 1:10 am entry), UI-AUDIT-LOG.md, ledger LK440-LK441"
+  ],
+  "touched_files": [],
+  "verification": "On e4ed0423c: landing, glass, css_split, home_next and test:app fail only where untouched main fails (L-024, bottomBar bar.on pin, factory.css sibling rule, L-02, privacy facts). Not checked: real phone, Safari, Firefox, login and signup pages under the bar, the last preview build's state.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
