@@ -4,12 +4,18 @@
   "session": "8fc21908-2a0a-4ff1-a06a-bbeebec1cfa3",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-18T11:20:09.570054+00:00",
-  "last_active": "2026-12-18T11:30:43.531300+00:00",
+  "last_active": "2026-12-18T11:42:17.573011+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
   "task": "",
   "touched": [
-    "src/lib/factory/prompts.mjs"
+    "src/lib/factory/forecast.mjs",
+    "src/lib/factory/decide.mjs",
+    "src/lib/factory/prompts.mjs",
+    "src/lib/factory/rsi.mjs",
+    "data/tests/factory_referee_score.test.mjs",
+    "data/tests/factory_forecast.test.mjs",
+    "src/lib/server/factory/api.mjs"
   ]
 }
