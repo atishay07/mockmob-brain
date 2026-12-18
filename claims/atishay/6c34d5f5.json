@@ -4,15 +4,12 @@
   "session": "6c34d5f5-63fd-43d6-b721-99b30a8d3ff8",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-17T20:08:54.590531+00:00",
-  "last_active": "2026-12-18T06:43:04.274232+00:00",
+  "last_active": "2026-12-18T06:54:42.842332+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
   "task": "",
   "touched": [
-    "tmp/1218b/motion.mjs",
-    "tmp/1218b/probe.mjs",
-    "tmp/1218b/labmotion.mjs",
     "tmp/1218b/optap.mjs",
     "tmp/1218b/msg-a.txt",
     "tmp/1218b/msg-b.txt",
@@ -49,6 +46,9 @@
     "src/app/features/featurePieces.test.mjs",
     "tmp/1218b/darkall.mjs",
     "tmp/1218b/report.py",
-    "tmp/1218b/sections.mjs"
+    "tmp/1218b/sections.mjs",
+    "tmp/1218b/shots.mjs",
+    "src/app/r22-lower.css",
+    "tmp/1218b/pairs.py"
   ]
 }
