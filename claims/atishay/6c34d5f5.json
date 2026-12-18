@@ -4,7 +4,7 @@
   "session": "6c34d5f5-63fd-43d6-b721-99b30a8d3ff8",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-17T20:08:54.590531+00:00",
-  "last_active": "2026-12-18T07:52:48.222352+00:00",
+  "last_active": "2026-12-18T08:05:46.155644+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
@@ -46,6 +46,8 @@
     "src/app/r22-lower.css",
     "tmp/1218b/pairs.py",
     "src/components/landing/r22Lower.test.mjs",
-    "tmp/1218b/sheet.py"
+    "tmp/1218b/sheet.py",
+    "flutter_app/lib/features/result/recap/record_parts.dart",
+    "flutter_app/android/app/src/main/kotlin/in/mockmob/app/MainActivity.kt"
   ]
 }
