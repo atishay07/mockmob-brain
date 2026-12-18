@@ -4,15 +4,12 @@
   "session": "8fc21908-2a0a-4ff1-a06a-bbeebec1cfa3",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-18T11:20:09.570054+00:00",
-  "last_active": "2026-12-18T12:57:03.862570+00:00",
+  "last_active": "2026-12-18T13:10:14.543460+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
   "task": "",
   "touched": [
-    "src/lib/factory/rsi.mjs",
-    "data/tests/factory_referee_score.test.mjs",
-    "src/lib/server/factory/api.mjs",
     "tmp/factory-local/tools/levels-report.mjs",
     "data/tests/factory_forecast.test.mjs",
     "supabase/migrations/20261218120000_question_factory_auto.sql",
@@ -21,11 +18,12 @@
     "src/components/admin/factory/CoverageParts.jsx",
     "src/components/admin/factory/AutoParts.jsx",
     "src/components/admin/factory/OverviewScreen.jsx",
-    "src/components/admin/factory/NewRunScreen.jsx",
     "tmp/factory-local/tools/seed-panel-world.mjs",
-    "src/lib/factory/auto.mjs",
     "src/lib/factory/engine.mjs",
     "src/lib/server/factory/tick.mjs",
-    "data/tests/factory_auto.test.mjs"
+    "data/tests/factory_auto.test.mjs",
+    "src/lib/factory/auto.mjs",
+    "src/components/admin/factory/NewRunScreen.jsx",
+    "data/tests/factory_panel_cover.test.mjs"
   ]
 }
