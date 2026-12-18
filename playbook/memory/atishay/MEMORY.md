@@ -15,3 +15,5 @@
 - [V716 qualification result (Oct 2026)](mockmob-v716-qualification-oct-2026.md) — frozen V716 failed fresh qualification (0 FA, valid 16/20); never edit frozen files mid-run; use --use-system-ca
 - [Card language verdict (Dec 2026)](mockmob-card-language-dec-2026.md) — owner on feature cards: refined widget-scale pieces, brand 3D objects, no black boxes, no bare figures; check a preview's HTML first
 - [Bash heredoc quirk](harness-bash-heredoc-quotes.md) — a heredoc holding ''' fails here; write the script with the Write tool
+- [Worktree builds need webpack](mockmob-worktree-next-webpack.md) — Turbopack fails on the linked node_modules; local factory panel recipe
+- [No scores, say what was checked](owner-no-scores-say-what-was-checked.md) — owner let down by a "10 out of 10" claim (18 Dec 2026); report checked vs not checked
