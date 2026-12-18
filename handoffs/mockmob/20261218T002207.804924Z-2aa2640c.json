@@ -1,0 +1,20 @@
+{
+  "id": "20261218T002207.804924Z-2aa2640c",
+  "observed_at": "2026-12-18T00:22:07.804924+00:00",
+  "agent": "claude-fable-5-2 (design sub-agent, product lane)",
+  "task": "Card pass 18 Dec (third brief), product lane: /features, /daily, /sunday-mock, /key-cards, /about in the home page card language",
+  "status": "complete",
+  "done": "Branch design/1218c-product, 3 commits on origin/design/1217-glass, head 90658c0f5, not pushed. New sheet src/app/r23-product.css. /features: nine lit paper cards (five show the home shelf pieces via features/FeaturePiece.jsx, two new slips, two desk objects); the dark tour screens and FeatureScreen.jsx are gone. /daily: CSS only, home ticket look. /sunday-mock: lit ticket with the pile of papers, ruled figures. /key-cards: home Key card beside the head. /about: tiles became an open ruled ledger. The home pieces' drawing is derived from r20-shelf.css by scripts/brand/derive-feature-pieces.mjs into features/shelf-pieces.g.css and key-cards/shelf-card.g.css.",
+  "next": "Lead agent: look at the before/after sheets, then merge or cherry-pick the three commits. If r20-shelf.css changed since f9000d37c, run node scripts/brand/derive-feature-pieces.mjs after merging (featurePieces.test.mjs fails until then). Judge on a real phone; check /daily Start and result states, which the test browser could not reach.",
+  "blockers": [],
+  "evidence": [
+    "tmp/1218c/out in checkout t3-9788edb4-7612eab721dfdf2b: REPORT.md and features-, daily-, sunday-mock-, key-cards-, about-before-after.jpg"
+  ],
+  "touched_files": [
+    "src/app/r23-product.css; src/app/features/*; src/app/key-cards/page.js; src/app/key-cards/shelf-card.g.css; src/app/daily/page.js; src/app/sunday-mock/page.js; src/app/sunday-mock/SundayNext.jsx; src/app/about/page.js; scripts/brand/derive-feature-pieces.mjs; data/tests/pub_c_1119.test.mjs; data/tests/web_fixb_1019.test.mjs"
+  ],
+  "verification": "Landing set 454 of 481 and test:app 1798 of 1803 (only the five failures the brief lists as main's own); test:keycards 166, keycards-ui 40, du 61, subjects 62, featurePieces 6 pass; eslint clean on changed files; dark census 0 on all five pages apart from the footer; 390, 360, 768, 1440 looked at in Day and Night. Not checked: real phone, Safari, Firefox, /daily Start and result states, key-cards chapter pages.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
