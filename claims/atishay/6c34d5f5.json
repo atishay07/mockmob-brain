@@ -4,7 +4,7 @@
   "session": "6c34d5f5-63fd-43d6-b721-99b30a8d3ff8",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-17T20:08:54.590531+00:00",
-  "last_active": "2026-12-17T23:50:46.347377+00:00",
+  "last_active": "2026-12-18T00:04:48.560759+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
@@ -48,6 +48,8 @@
     "tmp/1218b/ctl1.py",
     "tmp/1218b/press.mjs",
     "src/components/landing/examScreen.test.mjs",
-    "tmp/1218b/head.py"
+    "tmp/1218b/head.py",
+    "tmp/1218b/hyd.mjs",
+    "tmp/1218b/segfix.py"
   ]
 }
