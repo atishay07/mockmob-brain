@@ -1,3 +1,10 @@
+## 18 Dec 2026, about 8:25 am IST — factory: coverage run 2 finished; 923 factory questions published, 916 of 916 audits clean
+
+- Coverage run 2 (ccb1ab8d, harder level mix) finished at 8:24 am after the NUL fix: 280 decided, 247 passed, 33 refused, 0 failed; all audited clean and published; USD 39.51.
+- The loop's pace held in production: runs 9fc56349 and ccb1ab8d each recorded `metrics.loop: { waits: 'pace', next_after: 2026-12-18T21:54Z }` (19 Dec, 3:24 am IST), counted from cycle 325cc331.
+- Totals at 8:24 am: 1,050 asked, 924 passed, 122 refused, 2 failed; 923 published; 916 of 916 audits clean, none pulled; USD 0.17 a passed question all time; all-time spend USD 269.95; balance figure USD 207.36 (enter the Console's figure when convenient).
+- No production database change in this entry.
+
 ## 18 Dec 2026, about 8:10 am IST — factory: the night's result; a stuck batch found and fixed (NUL character); LIVE = main 811e7c048
 
 - Coverage run 1 (9fc56349, milder level mix) finished at 5:46 am: 280 decided, 250 passed, 30 refused, 1 failed; 250 of 250 audited clean, all published; USD 39.98 (USD 0.16 a passed question); the judge picked ours 159 of 250.
