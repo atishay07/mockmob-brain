@@ -1,0 +1,20 @@
+{
+  "id": "20261218T001908.272951Z-c25ff14e",
+  "observed_at": "2026-12-18T00:19:08.273951+00:00",
+  "agent": "claude-fable-5-2 (design sub-agent, guides lane)",
+  "task": "Card pass carried through the site, 18 Dec 2026 (third brief), guides lane: /cuet-2027, the three other long guides, /cuet, /cuet/[subject], /cuet-2026-coverage and its subject pages",
+  "status": "complete",
+  "done": "Branch design/1218c-guides, 2 commits on origin/design/1217-glass, head 506e8826b, not pushed. New sheet src/app/r23-guides.css (imported by SeoContentPage.jsx, SubjectLandingPage.jsx, src/app/cuet/page.js and both coverage pages; scoped to .gd-page, .sj-page, .sjx, .cov). Coverage index: 99 percent beside 686 marks, subjects as one ruled ledger a stream. Coverage subject page: the ink All key (the lane's only dark surface) is now a raised key in a track, chapter picker a well, questions as ruled rows on one sheet, Key card as a white card with volt tab. Guides and subject pages: paper facts as a question paper's cover, FAQ as the home page's sheet, close on the page's paper, subject link rows and other-subject keys carry the brand objects, help rows carry desk objects and Mobi instead of line icons. /cuet left almost as it was. No word, number, link, heading order or JSON-LD changed.",
+  "next": "Lead agent: look at the eight before/after sheets at thumbnail size, then cherry-pick or merge the two commits onto design/1217-glass. Judge on a real phone. Not checked: Safari, Firefox, a keyboard walk, reduced motion by eye, Night on desktop, signed-in, a production build, per-subject pages other than Accountancy and Sociology.",
+  "blockers": [],
+  "evidence": [
+    "tmp\\1218c\\out in checkout C;C:\\Program Files\\Git\\Users\\atish\\.t3\\worktrees\\mockmob copy\\t3-0a26acb7-06cb59c281c1f326; REPORT.md and eight <page>-before-after.jpg sheets; before and after phone shots in out\\before and out\\after"
+  ],
+  "touched_files": [
+    "src/app/r23-guides.css, src/components/SeoContentPage.jsx, src/components/subject/SubjectLandingPage.jsx, src/app/cuet/page.js, src/app/cuet-2026-coverage/page.js, src/app/cuet-2026-coverage/[subject]/page.js, src/components/coverage/CoveragePieces.jsx, src/components/coverage/coverageTally.mjs, src/components/coverage/coverageTally.test.mjs, src/lib/guideSubject.mjs, data/tests/guides_r23_1218.test.mjs"
+  ],
+  "verification": "Landing set 454 of 481 and test:app 1798 of 1803 (the same failures as before the pass: L-024, bottomBar one row, factory.css sibling rule, L-02, privacy AI services); test:subjects 62 of 62; guide, subject, marks, coverage and the two new tests 65 of 65; eslint clean. Headless Chrome at 390x844 Day and Night, 360x640, 768x1024, 1440x900: real taps on the filter keys, chapter picker, a palette number, question and FAQ rows and a contents key, hit tests on every key, scroll width equals the window; dark.mjs on all eight pages at both sizes lists only the footer. Dev server stopped, .next-dev deleted, node_modules junction unlinked.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
