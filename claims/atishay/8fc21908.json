@@ -4,13 +4,12 @@
   "session": "8fc21908-2a0a-4ff1-a06a-bbeebec1cfa3",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-18T11:20:09.570054+00:00",
-  "last_active": "2026-12-19T13:48:34.474285+00:00",
+  "last_active": "2026-12-19T14:58:27.137255+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
   "task": "",
   "touched": [
-    "src/lib/factory/engine.mjs",
     "data/tests/factory_auto.test.mjs",
     "src/lib/factory/auto.mjs",
     "src/components/admin/factory/NewRunScreen.jsx",
@@ -21,6 +20,7 @@
     "src/lib/server/factory/tick.mjs",
     "tmp/factory-local/tools/seed-chemistry.mjs",
     "tmp/factory-local/tools/prod-read-check-2.mjs",
-    "tmp/factory-local/specs/auto-verify-1219.json"
+    "tmp/factory-local/specs/auto-verify-1219.json",
+    "tmp/factory-local/tools/prod-watch.mjs"
   ]
 }
