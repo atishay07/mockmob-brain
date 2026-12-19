@@ -4,14 +4,12 @@
   "session": "8fc21908-2a0a-4ff1-a06a-bbeebec1cfa3",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-18T11:20:09.570054+00:00",
-  "last_active": "2026-12-19T16:20:24.391478+00:00",
+  "last_active": "2026-12-19T16:30:27.600818+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
   "task": "",
   "touched": [
-    "src/lib/factory/auto.mjs",
-    "src/components/admin/factory/NewRunScreen.jsx",
     "data/tests/factory_panel_cover.test.mjs",
     "supabase/dryrun/20261218120000_question_factory_auto.dryrun.sql",
     "docs/factory/DEPLOY.md",
@@ -27,6 +25,14 @@
     "tmp/factory-local/tools/prod-tells.mjs",
     "tmp/factory-local/tools/prod-match-heads.mjs",
     "tmp/factory-local/tools/prod-option-build.mjs",
-    "scripts/factory/option-builds.mjs"
+    "scripts/factory/option-builds.mjs",
+    "src/lib/factory/checks.mjs",
+    "src/lib/factory/form.mjs",
+    "src/lib/factory/prompts.mjs",
+    "data/tests/factory_forecast.test.mjs",
+    "data/tests/factory_option_build.test.mjs",
+    "tmp/factory-local/specs/option-build-1219.json",
+    "tmp/factory-local/tools/local-option-build.mjs",
+    "docs/factory/OPERATE.md"
   ]
 }
