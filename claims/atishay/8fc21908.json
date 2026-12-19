@@ -4,7 +4,7 @@
   "session": "8fc21908-2a0a-4ff1-a06a-bbeebec1cfa3",
   "host": "DESKTOP-J4JVOM0",
   "started_at": "2026-12-18T11:20:09.570054+00:00",
-  "last_active": "2026-12-19T16:03:42.191381+00:00",
+  "last_active": "2026-12-19T16:10:03.878484+00:00",
   "repo": "mockmob",
   "branch": "main",
   "cwd_name": "mockmob copy",
@@ -21,6 +21,10 @@
     "tmp/factory-local/tools/prod-read-check-2.mjs",
     "tmp/factory-local/specs/auto-verify-1219.json",
     "tmp/factory-local/tools/prod-watch.mjs",
-    "tmp/factory-local/tools/prod-picks.mjs"
+    "tmp/factory-local/tools/prod-picks.mjs",
+    "tmp/factory-local/tools/prod-levels-room.mjs",
+    "tmp/factory-local/tools/prod-refused.mjs",
+    "tmp/factory-local/tools/prod-tells.mjs",
+    "tmp/factory-local/tools/prod-match-heads.mjs"
   ]
 }
