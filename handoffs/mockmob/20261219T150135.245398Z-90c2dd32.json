@@ -1,0 +1,33 @@
+{
+  "id": "20261219T150135.245398Z-90c2dd32",
+  "observed_at": "2026-12-19T15:01:35.245398+00:00",
+  "agent": "claude-fable-5-2 (owner's agent, T3 thread 8fc21908)",
+  "task": "Question factory final pass (owner, 18 Dec 2026): auto runs, levels on the paper's own scale, the panel. LIVE = main bdde151b1; first real auto run in production done on 19 Dec",
+  "status": "complete",
+  "done": "LIVE = main bdde151b1 (dpl_ECSnywCsghhWTtcZjBCL5cawZzao READY 19 Dec about 8:30 pm IST). Three pushes: 400b9b460 and 79f04e60b on 18 Dec (the work), bdde151b1 on 19 Dec (SPEC section 28 with the production result, one guide sentence). Rollback 811e7c048 (dpl_3MocQ32y9nhwXgeaCEav92AEMVbW), no database change needed. Production database: migration 20261218120000_question_factory_auto applied 18 Dec after a rolled-back dry run. Built: auto runs (questions + hours, waves of about 120, finish early, safety stops, outlook, one subject without a forecast chapter by chapter); levels on the owner's scale relative to the real paper, labelled by the three fit judges, mix 20/60/20 as a target for what comes out with asks worked back from outcomes (forecast runs and chapter runs); the draw counts pending and set-aside ideas and can fill gaps first; publish retried; panel (dashboard with what the bank needs and one finished-runs table, start screen with one run or auto run and expected levels, run page with what changed since last look). FIRST REAL RUN (19 Dec, 7:19 to 8:25 pm IST): auto run e5ef05c5, goal 10, one wave 53ad9f95 of 14 all on ideas the bank had nothing on; 12 passed, 12 of 12 audited clean and published, goal reached, 65 minutes, USD 3.59. Levels out: 1 easy, 10 medium, 1 hard (bank's first hard question on the new scale). The loop then started its daily cycle by itself (973b79a8; trial 3ca52e82 of playbook 8 against 7, drawn and planning under the new code).",
+  "next": "Owner decisions, nothing blocked: (1) re-label the 904 questions published on the old scale (three judges read each again, about USD 10 to 20, changes labels students see) or leave them counted apart; (2) whether questions the judges place a little above the paper should also go to NTA mode (now practice only); (3) more hard questions needs better writing of hard questions (1 in 4 to 7 planned hard comes out hard), not higher asks. To watch on the dashboard's finished-runs list: the real-or-ours judge picked ours in 11 of 12 line-ups in the first run (long-run 61 in 100). Check the result of trial 3ca52e82 on the Learning page. Not yet seen in production (tests only): a second wave, hours running out, a wave's limit raised, a safety stop, a publish retried, an auto run of a chapter-by-chapter subject, the signed-in panel in the owner's browser. Unrelated pre-existing failures: npm run test:factory 5, test:authored-publish 2.",
+  "blockers": [],
+  "evidence": [
+    "git: origin/main bdde151b1 = wt-1216-factory HEAD, nothing of this work uncommitted",
+    "Vercel: dpl_ECSnywCsghhWTtcZjBCL5cawZzao READY, production, aliased www.mockmob.in",
+    "qf_runs e5ef05c5 done ended goal_reached: asked 14, passed 12, published 12, audited 12 clean 12, spent_micro 3590621",
+    "qf_runs 53ad9f95 metrics.run.by_level came_out easy 1 medium 10 hard 1; metrics.publish published 12 nta_ready 6 index rebuilt",
+    "public.questions: the 12 are live with difficulty easy 1, medium 10, hard 1, source mockmob-factory-1",
+    "overview read after it: coverage accountancy 204 of 279, economics 204 of 293, business studies 201 of 263; balance figure 183.03",
+    "docs: wt-1216-factory/docs/factory/SPEC.md sections 22 to 28, OPERATE.md, DEPLOY.md; mockmob-brain/docs/NOW.md and STATUS.md entries of 19 Dec"
+  ],
+  "touched_files": [
+    "wt-1216-factory/src/lib/factory/*",
+    "wt-1216-factory/src/lib/server/factory/*",
+    "wt-1216-factory/src/components/admin/factory/*",
+    "wt-1216-factory/data/tests/factory_*.test.mjs",
+    "wt-1216-factory/supabase/{migrations,undo,dryrun}/20261218120000_question_factory_auto*",
+    "wt-1216-factory/docs/factory/{SPEC,OPERATE,DEPLOY}.md",
+    "mockmob-brain/docs/NOW.md",
+    "mockmob-brain/docs/STATUS.md"
+  ],
+  "verification": "369 factory tests pass, ESLint clean, next build --webpack passes (before the pushes of 18 Dec). Every new read called against production read only. Panel clicked through in a browser on a local copy at 375, 1366 and 1920 px. One full auto run completed in production with real calls on 19 Dec (above). The signed-in live panel was not opened by the agent.",
+  "cost_and_pending_requests": "USD 25.91 on the local factory on 18 Dec (level measurement, the owner's Anthropic credit). USD 3.59 for the production verification auto run on 19 Dec plus USD 0.07 for the loop's analyst. The loop's trial 3ca52e82 is the factory's own daily test (about USD 10 to 15, the owner's standing setting). Balance figure USD 183.03 before the trial.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
