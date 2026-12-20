@@ -648,3 +648,13 @@ What changed is in NOW.md (the 5:30 am entry). What to reuse and what to watch f
 - **A generated sheet to keep in step:** `/features` and `/key-cards` draw the home shelf's pieces from two sheets derived from `r20-shelf.css` (`node scripts/brand/derive-feature-pieces.mjs`; `featurePieces.test.mjs` fails until they match). Change the home shelf, run the script.
 - **The brief that worked for site-wide lanes:** `tmp/1218b/LANE-BRIEF-1218C.md` (the owner's verdicts in his words, the approved reference, the language as ten rules, the control tokens, what must not change, one sheet a lane, how to look, the census). Four lanes, about 45 minutes each, every one merged without a conflict because each owned one sheet and the shared sheets belonged to the lead alone.
 Not looked at: a real phone, Safari, Firefox, the signed-in site, the app.
+
+## 20 Dec 2026: the app's desk and the shorter Today (owner's agent, Claude Fable 5.2)
+
+- **A widget test with `tester.drag` does not prove a finger-followed gesture.** It sends one move. The desk's pull passed its test and stalled on the emulator, because the first move re-mounted the page and killed the recogniser. Drag in steps (`startGesture`, twenty `moveBy` with a pump between) and assert while the finger is still down.
+- **Never change the tree shape above a page in answer to a gesture on it.** Keep one shape and make the extra layers free at rest (identity transform, `Clip.none`).
+- **Reduced motion on the emulator:** Flutter reads Android's `transition_animation_scale`, not `animator_duration_scale`. Set both to 0 (and restart the app) or the reduced path is not what you are looking at. `tool/walk_learn2.sh`'s `l2_still` sets only the second.
+- **Reference pictures:** 137 outside `test/golden/today` were stale on version 24's own code (tools 30, You 24, onboarding 39, credits 10 and others). Check a baseline in a sparse checkout of the previous commit (copy `.dart_tool/package_config.json` and `package_graph.json` into it, then `flutter test --no-pub`) before blaming your change.
+- **A scroll back to the top in a test** that overshoots is Today's pull to refresh and leaves a 20 s timer pending. Return by the distance you went.
+- **Looked at, holds:** Today at 360 and 412, Day and Night, 1.0 and 1.3x text, in active, day one, done, error, loading, offline; the desk at rest, 30%, 65%, open, 1.3x text, reduced.
+- Not looked at: a real phone, TalkBack, a tablet width, frame rate of the turn on a slow phone.
