@@ -134,3 +134,4 @@ Owner (18 Dec 2026, about 3 am IST), after the loop's test was explained (one pr
 - Built as: a cycle starts after a run only if none started in the last 24 hours, a cycle started by hand counting too (SPEC section 19 in the code repo's docs/factory/SPEC.md).
 - Same night: every loop test before 18 Dec had run on mathematics, political science and sociology chapters, never commerce; fixed in main 03887fa97 (SPEC section 18).
 - Source: this thread's transcript (T3 thread 9f3cd27a), STATUS.md of 18 Dec in the team brain.
+
