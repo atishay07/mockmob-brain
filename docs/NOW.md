@@ -2,6 +2,33 @@
 
 **Before any UI work, read `UI-AUDIT-LOG.md` (this folder): what has already been looked at, what holds, what was fixed, what is open, and how to capture screens fast. Add your own findings to it. (Owner, 12 Nov 2026.)**
 
+## 20 Dec 2026, about 10 pm IST: website redesign IS LIVE. main = f59f16a6f, production deployment dpl_2BVVyRWt4RhfRAdr7DkkrqxLietX (was dpl_ECSnywCsghhWTtcZjBCL5cawZzao)
+
+Owner's agent (Claude Fable 5.2). The 9:15 pm push did not deploy: Vercel BLOCKED it ("Vercel user not found"). Cause: this machine's global git email (`C:/Users/atish/.gitconfig`) is the placeholder `your-email@example.com`, which GitHub matches to a stranger's account; every commit made on this machine on 20 Dec carries it (the app's six and the website's six), where earlier commits carry the owner's own address. Fix made: one empty commit on main authored with his own address (per command, `git -c user.email=...`); Vercel built and promoted it within a minute. The Turbopack build of the same code had passed in a clean copy first.
+- **Rule for every agent:** before committing here run `git config user.email`. If it is the placeholder, commit with `-c user.email=<the owner's address, as on main's earlier commits>`. A blocked Vercel row is the symptom. The global config was NOT changed by the agent; the owner was given the one command.
+- Not yet looked at by the agent on the live site: the signed-in Today and rail (it does not sign in to production). The owner is checking.
+
+## 20 Dec 2026, about 9:15 pm IST: website redesign PUSHED TO LIVE at the owner's word; main = 91f0fe8b6 (was bdde151b1). Vercel's production build NOT confirmed by the agent
+
+Owner's agent (Claude Fable 5.2). The owner could not see the signed-in pages on the preview (sign-in sends him to the live site) and said: "push it to live only so that I can see it there. There's no other way for me to see and test it".
+
+- `origin/main` merged into `design/1217-glass` (clean, merge commit 91f0fe8b6) and pushed to both `main` and the branch. This puts ALL 55 commits of the branch live, not Today and the rail alone: the public pages' glass and paper pass of 17 to 18 Dec (home, log in, sign up, pricing, features, guides, DU tools) went with it. No migration, payment or credit file is in the branch's diff.
+- Tests on the merged code: `test:today` 155 of 155; `test:recovery` 664 pass, 3 todo; `test:question-reorder` 25 pass, 1 skipped; `test:app` 1,799 pass, 2 fail, both naming main's own question-factory files (`factory.css: .fx-stem > * + *` against the bare-star style rule; the AI-services page list against `src/lib/server/factory/executor.mjs`). Not from the redesign; left for the factory's owner.
+- NOT confirmed: that Vercel built and promoted it. The agent polled www.mockmob.in for ten minutes, saw no new deployment id, and was then answered by Vercel's security checkpoint (403, challenge), which it did not try to pass. The owner checks in his browser or the Vercel dashboard. To undo: Vercel dashboard, Deployments, promote the previous production deployment (instant), or revert the merge on main.
+- The main checkout on this machine (`Desktop/mockmob copy/mockmob copy`) is still at bdde151b1 locally; it was not touched.
+
+## 20 Dec 2026, about 8 pm IST: app version 26 (1.0.28+26) BUILT in Desktop/MockMob-build-26 and replaces 25; the desk is on the LEFT (LK450). His upload pending; website still on the preview branch; LIVE unchanged (main bdde151b1)
+
+Owner's agent (Claude Fable 5.2, T3 Code), same session as the entry below. He liked the direction and corrected the side: the tabs run left to right, so the desk belongs before Today, opened by the rightward pull that had nothing on it, and Today's left swipe stays Practice's.
+
+- **App** (`app/1217-glass`, pushed, head 8798b5b3f): 6d21c895d moves the desk to the left (the sheet turns aside to the right, hinged on its right edge; the paper tab is on Today's left edge; `TabSwipe` reads Today's rightward drag as the pull and its leftward drag changes tab again), makes a slow drag settle by a third of the way from where it began (was one fixed mark, so a slow close needed a longer drag than a slow open), and lets a screen reader read the open desk (it was being read the covered page and none of the desk; see UI-AUDIT-LOG). 8798b5b3f is the version. Signed with the upload key, sells, 16 KB check clean. Bundle SHA-256 d49d3abb...29d1f8.
+- **Build folder:** Desktop/MockMob-build-26 (bundle, symbols, README, OWNER-STEPS, and `preview/desk-on-the-left-emulator.mp4`, a recording of the real gesture). Version 25's folder is renamed "MockMob-build-25 (old, desk on the right - use 26)"; 25 was never uploaded.
+- **Verified:** unit suite 9,187 pass, 2 fail (the same two motion-style checks); Today's 234 pictures pass (the desk's 14 re-recorded and looked at); analyze clean; Android 14 emulator, sample-data build, 360 dp: slow pull, slow close, flick, a key, Back, left swipe to Practice and back, the edge tab, and the accessibility listing with the desk open.
+- **Website:** nothing changed in it. A local production build of `design/1217-glass` (2c3d15fe4) with `next build --webpack` compiled and generated all 462 static pages (the default Turbopack build cannot run in that checkout: its node_modules is a link out of the folder). That build read the production database for its static pages, reads only, as the checkout's `.env.local` points there. Whether Vercel's own preview build is green was not seen: the preview is behind Vercel sign-in and the repository is private. The branch is 10 commits behind main (all question-factory work) and merges with it cleanly (`git merge-tree`). Not merged, not live.
+- **Not verified:** a real phone; the signed bundle installed; TalkBack's own voice; a tablet; Safari, Firefox.
+- **His to do:** watch the recording, try the build, upload 26, and say whether the website branch goes live.
+- **Disk:** C: 67 GB free. Build output deleted in both checkouts.
+
 ## 20 Dec 2026, about 6:15 pm IST: redesign pass finished after a stopped Codex session (LK447 to LK449). App version 25 (1.0.27+25) BUILT in Desktop/MockMob-build-25, his upload pending; website on the preview branch; LIVE is unchanged (main bdde151b1)
 
 Owner's agent (Claude Fable 5.2, T3 Code). The owner's Codex session of 20 Dec ("Redesign MockMob app and website", handoff `handoffs/mockmob/20261220T072119.952237Z-2f4ac2a1.md`) ran out of usage with uncommitted edits in both checkouts. He asked for it to be finished and pushed without a check-in, and rejected its app drawer ("a smart 3D sidebar ... only add if you are able to do a tasteful implementation of something unique and easy to use").

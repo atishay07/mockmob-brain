@@ -658,3 +658,13 @@ Not looked at: a real phone, Safari, Firefox, the signed-in site, the app.
 - **A scroll back to the top in a test** that overshoots is Today's pull to refresh and leaves a 20 s timer pending. Return by the distance you went.
 - **Looked at, holds:** Today at 360 and 412, Day and Night, 1.0 and 1.3x text, in active, day one, done, error, loading, offline; the desk at rest, 30%, 65%, open, 1.3x text, reduced.
 - Not looked at: a real phone, TalkBack, a tablet width, frame rate of the turn on a slow phone.
+
+## 20 Dec 2026, evening: the desk moved to the left (owner's agent, Claude Fable 5.2)
+
+- **Anything drawn UNDER a page is silent to a screen reader unless the page is switched off.** Every route carries a modal barrier with `BlockSemantics`, which drops the semantics of whatever was painted before it, up to the nearest semantic boundary. The desk is painted before the sheet, so with the desk open TalkBack got the covered page and none of the desk. Fix: `ExcludeSemantics(excluding: lifted > 0)` round the page (same widget at rest, so the tree keeps its shape). Check with `adb shell uiautomator dump` (the `labels` helper in `tool/emu_rec.sh`): if what you see is not in the listing, a screen reader cannot reach it.
+- **A node inside a perspective transform reaches Android with empty bounds** ([0,0][0,0]). Give a turned layer's control a flat twin outside the transform for the screen reader and keep the touch target inside.
+- **A drag that settles by one fixed mark is lopsided.** Decide by distance from where the drag began (a third either way); a flick decides by direction.
+- **`adb shell input swipe` and drag slop:** the recogniser's start point is after the slop, so a 170 dp swipe is about 152 dp of travel. Leave margin when a scripted swipe is meant to cross a threshold.
+- **Emulator:** `-gpu swiftshader_indirect` crashed it when the app opened (exit 139), and after that the saved snapshot would not load; `-no-snapshot` with the default graphics works.
+- **Website checkout `wt-1217-design`:** `next build` (Turbopack) stops with "Symlink node_modules is invalid, it points out of the filesystem root"; `next build --webpack` runs. It reads production for static pages. Delete `.next` after (1.8 GB).
+- **Direction rule (LK450):** the app's places run left to right; a surface that is not a tab goes before the first, on the pull that had nothing on it. Never take the swipe to the next tab.
