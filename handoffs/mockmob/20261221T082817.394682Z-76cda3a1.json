@@ -1,0 +1,35 @@
+{
+  "id": "20261221T082817.394682Z-76cda3a1",
+  "observed_at": "2026-12-21T08:28:17.394682+00:00",
+  "agent": "claude",
+  "task": "Jarvis: open/close/exit, tray icon, desktop+Start icon launcher, and the Jarvis window (status, history with step timing, controls) after owner 13:06 report that Quit left no way to reopen",
+  "status": "active",
+  "done": "Close vs exit split (close keeps app+keys; exit ends all); Desk AppKeeper + /api/app/* + app line; open_jarvis.pyw launcher; Start+desktop Jarvis.lnk; tray icon; Jarvis window (desk/web/app.*) with controls (models.toml, ui.json) and history (desk/activity.py). Real Jarvis restarted 13:56 via launcher while owner idle; close/open/exit/reopen verified live",
+  "next": "Part two: expert actions + fast element judge in Desk (owner 13:15: new tab via right-click menu, 9.25 s; scroll to top 13.7 s; close tab 11.7 s with an unconfirmed close click by the escalated model). Measure before/after on throwaway windows",
+  "blockers": [
+    "C: 69.9 GB free, below the owner's 200 GB floor (no heavy work done)"
+  ],
+  "evidence": [
+    "audits/jarvis/JARVIS-SHELL-2026-12-21.md",
+    "apps/desk/tests/test_app_shell.py"
+  ],
+  "touched_files": [
+    "apps/desk/desk/server.py",
+    "apps/desk/desk/ff/client.py",
+    "apps/desk/desk/ff/ui.py",
+    "apps/desk/desk/ff/desk_link.py",
+    "apps/desk/desk/activity.py",
+    "apps/desk/desk/settings.py",
+    "apps/desk/desk/console.py",
+    "apps/desk/desk/ff/prefs.py",
+    "apps/desk/desk/ff/tray.py",
+    "apps/desk/open_jarvis.pyw",
+    "apps/desk/desk/web/app.html",
+    "scripts/schedule/make-jarvis-shortcut.ps1",
+    "apps/desk/README.md"
+  ],
+  "verification": "test_app_shell 62/62 (venv); system-Python suite 784 OK (106 skipped); venv suite 747 run, 5 cv2 import errors only; real tray + Edge app window probes; live restart and close/open/exit/reopen on real Jarvis (0.42/0.20/0.77/5.64 s)",
+  "cost_and_pending_requests": "No model calls in this part; Edge window profile in apps/desk/.state/window (small)",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
