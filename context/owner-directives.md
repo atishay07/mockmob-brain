@@ -217,3 +217,6 @@ The owner's own words from prompts that set a standing rule. Newer decisions can
 
 - id: a78f2c7c37 | 2026-12-18 | claude | mockmob
   > I hope you can just replicate this for the entire site everywhere, wherever you feel the improvement is needed.
+
+- id: f9a7a98c2e | 2026-12-24 | claude | mockmob
+  > Other agents are editing other pages in the same checkout right now, so touch only your lane's files and never revert anything you did not write.
