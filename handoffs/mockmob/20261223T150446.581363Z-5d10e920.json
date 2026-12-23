@@ -1,0 +1,21 @@
+{
+  "id": "20261223T150446.581363Z-5d10e920",
+  "observed_at": "2026-12-23T15:04:46.581363+00:00",
+  "agent": "claude-auto",
+  "task": "Auto-capture: claude session 6583cbbf",
+  "status": "paused",
+  "done": "Auto-captured at PreCompact. Turns: 1. Last message: The landing page redesign is finished and running on this PC, but it isn't live and nothing is committed. You can click through it at **http://localhost:3588** for about two hours.\n\n![Before and after, laptop](C:/Users/atish/Desktop/mockmob%20copy/wt-1223-landing/tmp/1223/report/hero.png)\n\n![Before and after, phone](C:/Users/atish/Desktop/mockmob%20copy/wt-1223-landing/tmp/1223/report/phone.png)\n\n",
+  "next": "Unverified auto-capture. Read the session transcript and live repo state before continuing.",
+  "blockers": [],
+  "evidence": [
+    "C:\\Users\\atish\\.claude\\projects\\C--Users-atish-Desktop-mockmob-copy-mockmob-copy\\6583cbbf-1759-449b-8898-e21efcb0fe96.jsonl"
+  ],
+  "touched_files": [
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1223-landing\\tmp\\1223\\frames.py",
+    "C:\\Users\\atish\\Desktop\\mockmob copy\\wt-1223-landing\\tmp\\1223\\CONCEPT.md"
+  ],
+  "verification": "auto-captured by hook; not agent-verified",
+  "cost_and_pending_requests": "unknown; hook does not see provider receipts",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
