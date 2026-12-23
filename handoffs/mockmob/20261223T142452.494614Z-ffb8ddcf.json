@@ -1,0 +1,23 @@
+{
+  "id": "20261223T142452.494614Z-ffb8ddcf",
+  "observed_at": "2026-12-23T14:24:52.495614+00:00",
+  "agent": "codex",
+  "task": "Prepare a paste-ready prompt for Opus to rethink the MockMob landing page after the owner's feedback on the 23 Dec redesign, prompt only.",
+  "status": "complete",
+  "done": "Prepared a standalone follow-up prompt based on the owner's visible feedback. Suggested competing openings, trial-to-Lab proof, full landing journey and media performance checks. No implementation, commit or deployment.",
+  "next": "Owner can paste into existing Opus thread. Earlier landing work remains untouched.",
+  "blockers": [],
+  "evidence": [
+    "wt-1223-landing/tmp/1223/report/hero.png",
+    "wt-1223-landing/src/app/page.js",
+    "wt-1223-landing/src/components/landing/heroFilmConfig.mjs",
+    "handoffs/mockmob/20261223T132054.819833Z-ac49500e.md"
+  ],
+  "touched_files": [
+    "MockMob-Opus-prompt.txt (local Codex visualizations folder, outside repo)"
+  ],
+  "verification": "Read back prompt and checked against the supplied screenshots, saved comparison, worktree and film configuration. No UI changes or runtime testing.",
+  "cost_and_pending_requests": "None pending",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
