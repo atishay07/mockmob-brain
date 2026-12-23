@@ -1,0 +1,18 @@
+{
+  "id": "20261223T195758.402733Z-e2bae36e",
+  "observed_at": "2026-12-23T19:57:58.402733+00:00",
+  "agent": "claude-auto",
+  "task": "Auto-capture: claude session c65cf9ff",
+  "status": "paused",
+  "done": "Auto-captured at SessionEnd. Turns: 1. Last message: **Lane `guides`: all four pages are built and working.** Nothing is committed.\n\n**Pages**\n- **/cuet-mock-test-free:** exam hall. The hall ticket is the subject picker, followed by the 60 minutes from start to answers.\n- **/cuet-practice-tests-online:** rooftop. The \"How long have you got?\" clock, then five playable questions on notebook paper.\n- **/cuet-previous-year-questions:** record room. 13 C",
+  "next": "Unverified auto-capture. Read the session transcript and live repo state before continuing.",
+  "blockers": [],
+  "evidence": [
+    "C:\\Users\\atish\\.claude\\projects\\C--Users-atish-Desktop-mockmob-copy-mockmob-copy\\c65cf9ff-2778-4932-bb8a-2358f4f4364f.jsonl"
+  ],
+  "touched_files": [],
+  "verification": "auto-captured by hook; not agent-verified",
+  "cost_and_pending_requests": "unknown; hook does not see provider receipts",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
