@@ -1,0 +1,26 @@
+{
+  "id": "20261223T174815.834859Z-6994b338",
+  "observed_at": "2026-12-23T17:48:15.834859+00:00",
+  "agent": "claude",
+  "task": "Landing page reimagined, second brief (owner, 23 Dec 2026); submitted for section-by-section feedback",
+  "status": "paused",
+  "done": "New home page on branch design/1223-landing in wt-1223-landing, uncommitted, not live. Sections in order: hero tower and five questions, Mistake Lab scroll story, Repair, CUET 2026 wall, Subjects, Exam screen, Night windows, Calendar, DU platform, Ticket price, Creators, FAQ, close, footer. Code in src/components/home27 and src/app/home27.css.",
+  "next": "Owner said it won't be the final website and is \"a bit over, too much\"; they will say which parts to keep, alter, fix or drop for the main site. Wait for that feedback; do not iterate or ship before it. Before any release: run the full suites again and check /signup and a signed-in visit.",
+  "blockers": [
+    "C: about 70 GB free, below the 200 GB floor",
+    "Never re-run scripts/gen-home-b.py: it reads the old page.js"
+  ],
+  "evidence": [
+    "wt-1223-landing/tmp/1223/report/desktop-page.png",
+    "wt-1223-landing/tmp/1223/report/phone-page.png"
+  ],
+  "touched_files": [
+    "wt-1223-landing/src/app/page.js",
+    "wt-1223-landing/src/app/home27.css",
+    "wt-1223-landing/src/components/home27/"
+  ],
+  "verification": "Final production build passes; home27 tests 16 of 16; desktop and phone walk clean console; 14 deep links land at both sizes. Full suites last ran before the final edits: 4,618 of 4,629 pass, 2 fail, both also failing on the live version. Not checked: real phones, Safari, Firefox, /signup greeting, signed-in visit, loading speed of the final build.",
+  "cost_and_pending_requests": "No new receipt information; reconcile source ledger before paid work.",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
