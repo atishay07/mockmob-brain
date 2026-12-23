@@ -1,0 +1,43 @@
+{
+  "id": "20261223T132054.819833Z-ac49500e",
+  "observed_at": "2026-12-23T13:20:54.819833+00:00",
+  "agent": "claude",
+  "task": "Landing page conversion redesign (owner, 23 Dec 2026, one hour, full latitude)",
+  "status": "paused",
+  "done": "On branch design/1223-landing in wt-1223-landing (cut from origin/main eb2a71848), uncommitted and not live. New hero card \"How many can you get wrong?\" (college, course, category; share link /?slips=course.college.category); the pick carries to Compass (row marked \"Your pick\"), the close and /signup greeting, kept only in localStorage mm:slip-pick:v1. Film is now a full-width stage under the hero that stands up on scroll. Free panel above Pro. New close \"Find your slips before CUET does.\" with rising bars. Nav Sign up free turns volt once the hero keys leave. Desktop: stacked section heads, shorter CUET 2026 sheets, larger Daily Five and Sunday cards, creators' reach beside the heading. CUET 2026 check moved from above the Mistake Lab to right after the five questions (owner had placed it above the Lab on 23 Nov; told in the report). Phone note \"works best on a laptop\" moved from the top to under the college strip.",
+  "next": "Owner looks at http://localhost:3588 (production build, runs up to 2 h) and decides: ship, change, or put the CUET 2026 check back above the Lab. On a yes: commit with the author email used on main's earlier commits (this PC's git email is a placeholder Vercel blocks), then release.",
+  "blockers": [
+    "C: about 59 GB free, below the 200 GB floor"
+  ],
+  "evidence": [
+    "wt-1223-landing/tmp/1223/report/hero.png",
+    "wt-1223-landing/tmp/1223/report/phone.png"
+  ],
+  "touched_files": [
+    "src/app/page.js",
+    "src/app/r24-landing.css",
+    "src/app/home-sheets.css",
+    "src/lib/homeCss.mjs",
+    "src/app/signup/SignupPageClient.jsx",
+    "src/components/landing/SlipRoom.jsx",
+    "src/components/landing/SlipSkyline.jsx",
+    "src/components/landing/FreeFirst.jsx",
+    "src/components/landing/slipModel.mjs",
+    "src/components/landing/slipStore.mjs",
+    "src/components/landing/slipModel.test.mjs",
+    "src/components/landing/CompassLadder.jsx",
+    "src/components/landing/HeroDockGate.jsx",
+    "src/components/landing/HomePricing.jsx",
+    "src/components/landing/homeCopy.mjs",
+    "package.json",
+    "data/tests/css_split.test.mjs",
+    "data/tests/home_next_1120.test.mjs",
+    "data/tests/release9_public_1018.test.mjs",
+    "src/components/landing/coverage2026.test.mjs",
+    "src/components/landing/desktopNoteGate.test.mjs"
+  ],
+  "verification": "Production build passes; lint clean on changed files. test:app 1806 of 1810 pass, 2 fail, both failing on the untouched tree too; auth 241, billing 564, DU 61, key cards 167 all pass; recovery 0 fail. 7 further landing tests outside test:app also fail on the untouched tree. Real clicks and keys on the card, share, deep link, Compass, close and sign-up greeting checked in headless Chrome on the production build. No sideways overflow at 16 widths, 320 to 2560. axe: nothing flagged in the new pieces; older flags remain. Phone load at CPU 4x, five runs each against the live commit's build: blocking time about equal (1810 v 1844 ms median), largest paint about 0.2 s later (868 v 648 ms). Phone scrolling no smoother than before. Not checked: real phones, Safari or Firefox, a screen reader, a signed-in visit, effect on sign-ups.",
+  "cost_and_pending_requests": "none (no paid model calls)",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "atishay"
+}
