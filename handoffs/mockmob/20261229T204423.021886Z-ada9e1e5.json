@@ -1,0 +1,16 @@
+{
+  "id": "20261229T204423.021886Z-ada9e1e5",
+  "observed_at": "2026-12-29T20:44:23.022025+00:00",
+  "agent": "claude-code (Saksham, CTO)",
+  "task": "On-camera ad script, second draft: plainer voice, feature by feature, after Saksham said the first \"feels AI\" and did not explain features",
+  "status": "paused",
+  "done": "Read Preparoo's reel properly this time (22 stills with its burned-in subtitles, sound off): hook to camera, then one feature at a time with its name as a big caption, a screen recording beside the speaker and one plain sentence on what it does, then \"check us out\" and a comment-LINK call. Read the live homepage and /pricing on mockmob.in. Rewrote the script in that shape, about 190 words, about 67 s: mocks (15 subjects, 50 questions, 60 minutes, NTA-style screen, unlimited on Pro), Mistake Lab, lesson and fresh question, NCERT Key cards, Ask Mobi, DU Compass, the CUET 2026 check (99% with the new bank, as the homepage says), free plan and Rs 99 Pro. Chat only; no file or repo change.",
+  "next": "Saksham records it. Atishay has not seen the wording; copy shown to students is his call.",
+  "blockers": [],
+  "evidence": [],
+  "touched_files": [],
+  "verification": "Every figure taken from www.mockmob.in or /pricing as served on 30 Dec 2026 (15 subjects, 50 questions in 60 minutes, unlimited mocks on Pro, 99% with the new bank counted after the exam, free Sunday mock and Daily Five, Rs 99 a month), except the short lesson, which is from the hero film. Length is from a word count, not a timed read.",
+  "cost_and_pending_requests": "",
+  "confidence": "agent-reported; verify evidence before acting",
+  "person": "saksham"
+}
